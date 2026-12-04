@@ -80,6 +80,7 @@ export default defineConfig({
           items: [
             { label: 'User Manual', link: '/business-partners/user-manual/' },
             { label: 'FAQ', link: '/business-partners/faq/' },
+            { label: 'Import from TallyPrime', link: '/business-partners/import-from-tallyprime/' },
           ],
         },
         {
