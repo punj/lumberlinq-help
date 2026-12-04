@@ -43,6 +43,37 @@ Open [app.lumberlinq.com](https://app.lumberlinq.com) in your browser and sign i
 | 5 | Create a **Consignment** and link Stock Units to it |
 | 6 | View **Reports** for operational and financial insights |
 
+## Video Tutorials
+
+LumberLinq has short videos you can watch inside the app. Open the **?** menu and press **Watch tutorials** (you also find it in your account menu, and as the **Tutorials** button in the phone menu).
+
+- **Start here and Step by step** are the set-up videos: the full tutorial, then Business Partner, Product, Location, Stock Unit and Tally sheet. They come in English, Hindi, Portuguese, French and Spanish. Choose the video language at the top.
+- **In-depth tutorials** are 16 longer videos (2 to 5 minutes each) that explain one area from start to finish. **They are in English only for now**: the voice and the words on the screen are English. In another language the cards are described in your language and marked **English only**. Other languages will follow.
+
+| Group | Video | Length |
+|-------|-------|--------|
+| Tally sheet | The Tally sheet, part 1: entering fast | 4:02 |
+| Tally sheet | The Tally sheet, part 2: rules, units and AI Import | 3:37 |
+| Stock and inventory | Stock In: from the load to your stock | 4:12 |
+| Stock and inventory | Stock Out: taking stock out | 4:39 |
+| Stock and inventory | Opening Stock | 2:24 |
+| Stock and inventory | Inventory: lots, batches and what is in stock | 3:34 |
+| Stock and inventory | When stock goes up and down, and fixing mistakes | 3:01 |
+| Stock and inventory | Off-cuts | 3:21 |
+| Stock and inventory | Price Lists | 3:36 |
+| Consignments | The Consignment, part 1: the deal and its status | 4:40 |
+| Consignments | The Consignment, part 2: papers, money and mistakes | 3:10 |
+| Mill | The Mill Job | 4:23 |
+| Mill | The Mill floor: tasks and your view | 2:15 |
+| Dashboards and sharing | The Command Center | 3:03 |
+| Dashboards and sharing | The Dashboard | 2:47 |
+| Dashboards and sharing | Export, Bundle and Share | 3:10 |
+
+Good to know:
+- Use the search box to find a video. The video that fits the page you are on is marked **For this page**, and a video you have watched gets a **Watched** tick (kept on that device).
+- The videos play from the internet, also in the phone apps, so you need a connection.
+- The pictures and numbers in the videos are sample data.
+
 ## Key Concepts
 
 **Stock Unit** — A truck load, container, or batch of timber that is measured via a tally sheet and tracked through inventory and consignments.
