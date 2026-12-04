@@ -31,10 +31,10 @@ Each one is a separate file from TallyPrime. The window has a tab for each and t
 ## Step 1. Export from TallyPrime
 
 1. In TallyPrime press **Alt+E** (Export), then choose **Masters**.
-2. Press **C** (Configure). Set **Type of Master** to **Accounting Masters** (for parties) or **Inventory Masters** (for stock items and godowns), and the file format to **Excel (Spreadsheet)**.
+2. Press **C** (Configure). Set **Type of Master** to **Accounting Masters** (for parties) or **Inventory Masters** (for stock items and godowns), and the file format to **XML (Data Interchange)**. (The Excel and CSV choices in TallyPrime do not hold the full party details, so use XML.)
 3. Press **E** (Export). TallyPrime saves the file in its export folder.
 
-TallyPrime's own page about exporting: [Export data in TallyPrime](https://help.tallysolutions.com/export-data-in-tally/). A simple Excel or CSV with columns such as *Name, Group Name, Address, GSTIN* also works.
+TallyPrime's own page about exporting: [Export data in TallyPrime](https://help.tallysolutions.com/export-data-in-tally/). A simple Excel or CSV with columns such as *Name, Group Name, Address, GSTIN* also works. A TallyPrime XML file can be up to 40 MB; Excel and CSV files up to 10 MB.
 
 ## Step 2. Upload and check
 
@@ -48,13 +48,30 @@ What we check for you:
 - **PIN code:** 6 digits. **State and city** are matched to our list, including old names (Orissa, Bangalore, Gurgaon, Bombay and so on).
 - **E-mail, phone and website:** a 10-digit number gets +91, a website gets https://.
 - **Bank details:** bank name, account number (9 to 18 digits) and IFSC (for example ICIC0000718). Several banks per party are kept.
-- **Products:** name length and the HS code (4 to 8 digits).
+- **Products:** name length. The HS code is optional: a blank one, or one that is not 4 to 8 digits, shows a warning and the item is imported without it.
 
 Things we fill in and mark with a small **auto** tag, which you can always change:
 
 - **Sawn timber, plank, board** become **Square**; **log, round, girth** become **Round**. If we are not sure we leave it empty and ask.
 - The **start of the HS code** from the shape (4403 for logs, 4407 for sawn timber). Add the remaining digits if you know them.
 - The **state** from the GSTIN or from a city in the address; the **city** from the address text.
+
+### Your file stays on your computer
+
+On the first screen of each import, a box says it again: the file is read in your browser and is never uploaded to our server. Only the rows you choose to import are saved. The box also lists the few fields we read (for parties: name, group, address, state, country, pincode, GSTIN, registration type, e-mail, phones, contact person, website and bank details). Balances, credit limits, prices and tax settings are not read.
+
+### Round or Square for many products
+
+On the **Products** check list the shape is a **Round | Square** switch on each row. Names with log, round, billet or girth are set to Round, and names with sawn, plank, batten or square to Square. For the rest:
+
+1. Tick the **Pick** box of the rows that should be Round, then press **Set Round** in the bar at the bottom.
+2. Tick the Pick box of the rows that should be Square, then press **Set Square**. The picks clear after each pass.
+3. Quick way: press the **Not sure** chip, then **Pick all shown**, and set them in one click.
+4. Press the **?** next to the chips for these steps. Pressing Round or Square on a row again clears it.
+
+### A party with no address
+
+An address is recommended, not required. A party with no address shows a warning (the row says **Check**), and you can still import it.
 
 ### One address per party
 

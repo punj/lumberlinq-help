@@ -77,6 +77,19 @@ Every batch of stock shown in Overview got there one of three ways. Which way de
 
 **A fourth way, from the mill itself:** a batch produced by a completed Processing Run (see "Processing" below) is labelled **Mill Output** — it was never bought or hand-typed, so Supplier/Purchase Date/Payment don't apply to it, same reasoning as the other methods above.
 
+### Which deliveries join the same batch?
+
+When you receive a Stock Unit into inventory, it joins an existing batch only when **all** of these match:
+
+1. the same **product**,
+2. the same **Loading Site** (the yard),
+3. the same **origin country**,
+4. it is not opening stock (opening stock never mixes with received stock),
+5. the batch is still **open**, and
+6. the batch was not marked **Keep separate** when it was received.
+
+When a batch is empty it closes. The next delivery opens a new batch with a new date. A mill job takes the oldest wood first, so one job can use more than one batch. Quality grade is not part of this rule. You can read the same rule in the small **?** next to the Easy Find switch on Mill Jobs.
+
 ### Batch Type Badge
 
 Every batch card shows a small colored badge naming which of the four ways above it came from: **Starting Stock** (hand-typed), **No Purchase on File** or **Partially Linked** (a real delivery with no purchase, or only some of its deliveries linked to one — both carry a small (?) icon explaining why), **Linked to a Purchase**, or **Mill Output**. Use this badge to spot at a glance which batches still need a Consignment linked, without opening each one.
@@ -288,6 +301,55 @@ A batch that matched through a job says how, for example *Milled from Teakwood R
 The **Compact** button switches Stock Lots to smaller cards: one big free-stock number and a thin bar (green free, orange held by a job, grey used). The Stock Unit, container, BL and consignment references open behind the small arrow. Your choice is remembered on that device.
 
 On **Mill Jobs**, each job shows *input → output*. Until the output product is picked, the draft pick is shown with a small **draft** tag.
+
+## Telling the Kinds of Stock Apart
+
+Wood that looks alike can be very different. Small coloured chips say which kind it is. They use the same colours everywhere.
+
+| Chip | Meaning |
+|---|---|
+| **Received** | Bought or delivered wood, received into inventory |
+| **Opening stock** | Wood you already had when you started (it never mixes with received stock) |
+| **Mill output** | Made by a normal mill job |
+| **Re-sawn** | Made by a Custom-Made job |
+| **Off-cuts** | Small leftover pieces from sawing. **Off-cuts approx.** means the sizes are still an estimate |
+| **Returned** | Wood returned by a customer |
+
+- **Stock in Hand:** each row has a **Type** column. A row made of lots of different kinds shows one chip per kind (up to 3, then "+N"). The **Type** filter above the table keeps only rows that contain that kind, and the search box also finds the type words.
+- **In / Out:** a mill row has a small kind chip under its movement type. After you pick **Made by mill**, a second choice appears: **Any kind**, **Mill output**, **Re-sawn** or **Off-cuts**. The Export has a **Kind** column. Dates and times in this list are in your own time zone, without a zone name.
+- **Lots:** the batch panel shows **Added** with the date and time. A batch made by a job also shows **Job finished** (or **Job running since** while the job runs). For off-cuts, a small **How to send these off-cuts out** help opens.
+
+## Mill Jobs: Easy Find and Classic Views
+
+A job code such as PR-2026-0105 is hard to remember. **Easy Find** names a job by what it is. At the top of Mill Jobs, the switch **Easy Find | Classic** chooses how jobs are shown. **Easy Find is on by default.** Your choice is saved for you, so it follows you to every device. **Classic** shows the screens exactly as before.
+
+**How a job is named in Easy Find**
+
+*Input product · Origin → Output product · Day, time*
+
+- Before the output product is picked it says **→ output pending**. A product picked while the job is running shows a **draft** tag. When the job is finished the tag goes.
+- The time is shown in your own time zone (your profile time zone).
+- The job code and nickname stay as a quiet line under the name.
+- Small pills show the type (**Mill job**, **Custom-made**, **Off-cuts**), the status, and what it is for: the number of the Stock Unit a Custom-Made job is made for (Transport ID first, Stock Unit ID only if there is none), or **For stock**.
+
+**The Mill Jobs list in Easy Find**
+
+- Jobs are grouped by when they were created: **This week**, **This month**, **Older**.
+- Each row has a coloured letter square. The letter is the first letter of the input product. The colour belongs to the product and its origin, so the same wood always has the same colour.
+- Press a row to open the side panel: where the wood came from, what the job is for, who works on it, when it was created, and input, output and outturn.
+  - **Wood from** opens that batch on Inventory → Overview.
+  - **For** opens the Stock Unit's tally sheet (only if you may open tally sheets).
+  - **Code** and **Open job** open the usual job card.
+
+**How a Stock Unit is named.** Where a Stock Unit is shown by its number (the **Came from** line, and the **For** pill of a Custom-Made job), LumberLinq shows its **container / truck / train number**. The **Stock Unit ID** (for example SU-000123) shows only when that number is blank. If you prefer Stock Unit IDs, use **Show units as: Container / Truck No. | Stock Unit ID** at the top of Mill Jobs. Your choice is saved for you and follows you to every device.
+
+Off-cuts tasks assigned to you also show under **My Tasks** on the Jobs tab of Mill Jobs.
+
+**Command Center.** On **Floor & Yield**, an **Off-cuts tasks** block shows the open tasks (the newest 8), how many wait for sizes and how many are being recorded. Press **Open** to go to the task. The block is hidden when no task is open. The **On the floor now** list shows running and paused jobs, and the waiting jobs **20 at a time**: press **Load 20 more** for the next ones. A Needs attention line appears when an off-cuts task has waited for sizes for more than 2 days.
+
+**Inventory Overview.** In **Needs attention**, press an off-cuts task row to open its details: when it was created (in your time zone), the task, its job, the operator, the machine and how it is measured. The line **N off-cuts batches have no mill job** opens those batches right there. For each one press **Link to a job** or **Nothing to link**.
+
+The same name and pills also appear on My Tasks, Live Floor, the job quick view, the Dashboard task cards, the Command Center floor list, the Off-cuts tasks, and on a batch made by a job (its **Job** tag).
 
 ## The Confirm Stock-Out Box
 

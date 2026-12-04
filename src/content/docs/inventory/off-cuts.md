@@ -18,7 +18,7 @@ description: Record the small leftover pieces from sawing as stock, roughly or p
    - Pick the **product** (sawn products only) and **where they are stored**. If they came from a finished mill job, pick it under **From mill job** (optional).
 3. **Step 2: Assign to operator** (optional): pick the person who will record the sizes after sawing, a machine and a note. The person gets a notification.
    - **Nobody assigned**: you enter the sizes yourself in step 3, and the batches are created at once.
-   - **Someone assigned**: a task is created. The operator enters the sizes after sawing.
+   - **Someone assigned**: a task is created. The operator enters the sizes after sawing. A message tells you where the task waits, with an **Open task** button that takes you straight to it (Easy Find view). You can always find open tasks on Inventory → Overview, in the **Off-cuts tasks** card.
 4. **Step 3: Sizes and volume**: one row per size and length range.
 
 ### The size grid
@@ -30,7 +30,22 @@ description: Record the small leftover pieces from sawing as stock, roughly or p
 - On a phone each size is a card with big fields, and **+ Add size** adds the next one.
 - **Ctrl + S** (Mac: **Cmd + S**) saves in the dialog.
 
+## After you save: where are they, and how do I send them out?
+
+**Where are they?**
+- **You assigned an operator:** a task was created. Press **Open task** in the message, or find it on **Inventory → Overview** under **Needs attention** (the **Off-cuts tasks** card). The operator also sees it under **My Tasks**. There is no batch yet: it appears when the operator presses **Done: create off-cuts**.
+- **Nobody was assigned:** the batches exist right away, marked **approx.**. The message says how many and has an **Open Stock Lots** button that opens the first one.
+
+**How do I send them out with the exact sizes?** The sizes you enter when you make off-cuts are an estimate. The exact sizes are taken when you load them.
+1. Make a **Stock Out** and tally the load with the real sizes, as for any load.
+2. Press **Confirm Stock-Out**. If the estimated batch is smaller than what you tallied, one question offers to add the difference.
+3. Confirm. The load takes exactly the volume you tallied. Then keep the leftover (the batch becomes **Measured**) or close it.
+
+The same steps are in the small **How to send these off-cuts out** help in the batch panel on Stock Lots.
+
 ## The operator's task
+
+In the Easy Find view the page where the sizes are entered is called **Record off-cut sizes**. It shows the product, when the task was created, the task code and the job it belongs to.
 
 The assigned person finds the task on **Inventory → Overview** (or **My Tasks**) and presses **Open**.
 
