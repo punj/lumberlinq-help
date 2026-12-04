@@ -53,6 +53,20 @@ Click an operator to open their Performance dialog — a summary of their stats 
 
 There is no standalone "My Tasks" page. If you have active processing runs assigned to you, they appear as a **"My Active Mill Tasks"** card grid on your Dashboard — click a task there to jump straight to that run on the Processing page.
 
+## Live Floor, Breaks and Breakdowns
+
+**Live floor** (a view on the Mill Jobs page, for admins) shows every running mill job as a card: the operator, the machine, what has been made so far (pieces and CBM) and when the last piece was counted. A small tag on each card tells you the state: **Recording** (pieces are coming in), **Quiet** (no new piece for a few minutes), **Offline** (the operator's phone has not shown the tally for a while), **On break**, **Breakdown** or **Machine out of service**. The cards update by themselves; there is no need to refresh. The Command Center shows the same jobs and lists the ones that need attention.
+
+**Stops (operator).** On the tally screen the operator can press **Break**, **Breakdown**, **Waiting** or **Help**. A break can have a planned length. A breakdown can have a photo and a note. While a stop is open the job shows as stopped, and the time is counted. The operator ends the stop with **Resume**. Admins get an alert when a breakdown is reported, and again if a stop lasts too long (a breakdown after 30 minutes and after 4 hours, a break that runs past its planned length).
+
+**Machine out of service.** After a breakdown an admin can mark the machine **out of service**. Nobody can resume that job until the machine is marked **back in service**. Starting another job on that machine shows a warning first.
+
+**Busy operator.** If you assign a job to an operator who is already running another job, the list shows a **busy** tag and the app asks you to pause the other job first.
+
+**Job Done.** The Output window shows the pieces and volume from the tally. If new pieces were counted after you opened the window, it warns you and **Job Done** stays disabled until you press **Refresh totals**, so stock never gets a stale number.
+
+**Reopen.** A completed job can be reopened by an admin to correct its output. It shows a **Reopened** tag. Finishing it again changes stock only by the difference. A reopened job cannot be cancelled.
+
 ## Common Problems
 
 **"I can't deactivate an operator"** — they still have active (in-progress or draft) tasks assigned. Reassign or complete those tasks first, then deactivate.
