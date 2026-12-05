@@ -3,7 +3,7 @@ title: How Stock Moves — Stock Unit, Lot, Mill Job
 description: The three words LumberLinq uses for stock, how wood moves from purchase to sale, which stock is used first, and what happens when you save and confirm a Stock Out.
 ---
 
-*Also searched as: batch, lot, mill job, processing run, mill run, process, transport unit, TU, stock unit, fifo, oldest first, hold, held, free stock, sold, stock out, stock in, where did it come from, trace to purchase, glossary, terms.*
+*Also searched as: 2nd cut, 3rd cut, cut label, trail, code prefix, SU, LOT, PR, OC, journey, hierarchy, batch, lot, mill job, processing run, mill run, process, transport unit, TU, stock unit, fifo, oldest first, hold, held, free stock, sold, stock out, stock in, where did it come from, trace to purchase, glossary, terms.*
 
 ## Three Words for Stock
 
@@ -22,8 +22,34 @@ Stock In (SU)  →  Lot  →  Mill Job (PR)  →  New Lot  →  Stock Out (SU)
 
 - A Stock In is **received into** a Lot. A Mill Job **makes** a new Lot. Stock Outs and Mill Jobs always **take from** a Lot.
 - A Lot can also be sold straight away (Stock In → Lot → Stock Out) — the Mill Job step is only there when wood is milled.
-- A new Lot can go to another Mill Job (re-saw) before it is sold.
+- A new Lot can go to another Mill Job (re-saw) before it is sold. The next Lot then carries a cut label (see **Cut Label** below).
 - One Lot can hold several Stock Ins (for example 3 containers of the same teak).
+
+## Spot the Code
+
+Every code starts with letters that tell you what it is.
+
+| Starts with | It is | Looks like | Good to know |
+|---|---|---|---|
+| `SU-` | Stock Unit (one load) | `SU-000092` | `SU-` and 6 digits, one number per load, never repeated. Where you typed a Transport ID, the app shows that name first and keeps `SU-` as the back-up. |
+| `LOT-` | Lot (a pile of the same wood) | `LOT-2026-0031` | `LOT-`, the year and 4 digits; the number starts again each year. |
+| `PR-` | Mill Job | `PR-2026-0022` | `PR-`, the year and 4 digits; the number starts again each year. |
+| `OC-` | Off-cuts task (paid add-on) | `OC-2026-0001` | `OC-`, the year and 4 digits. Each size recorded becomes its own Lot with an Off-cuts label. |
+| no code | Consignment (the deal) | named by the shipper | Found by its BL number, buyer order number or your own reference. |
+
+## Cut Label — 2nd cut, 3rd cut
+
+A Lot made by a Mill Job shows **Mill output**. When that Lot is cut again, the new Lot shows **2nd cut** next to its code, then **3rd cut**, and so on. The code itself never changes.
+
+- The label appears from the **2nd cut**. A Lot from a single Mill Job keeps the **Mill output** chip, and wood you bought or received has no label.
+- Off-cuts Lots have no cut label.
+- **Tap the label** to see the trail: every earlier Lot back to the wood you received, with the Mill Job between each two. Every code in the trail is a tap that opens its quick view; the **Back** button returns to the trail.
+- On a narrow screen the label shrinks to one dot per cut (for example three dots for 3rd cut). Tap it for the words.
+- It shows on the Stock Lots cards and in a Lot's quick view.
+
+## See the Whole Journey in the App
+
+The ⓘ next to the Inventory page titles has a **See the full journey** button. It opens a page with three views: **Flow** (a load from the truck to the buyer), **Tree** (what belongs to what) and **Words** (every name and its older names, plus quick answers). The code buttons at the top (SU-, LOT-, PR-, OC-) open a small example of each.
 
 ## Why They Are Kept Separate
 
@@ -112,6 +138,8 @@ A Lot made this way cannot be merged back into another Lot.
 | **Free** | In stock minus held — what can still be sold or milled. |
 | **Sold** | Taken by a confirmed Stock Out. |
 | **Sent to mill** / **Made by mill** | Wood a Mill Job took from a Lot / wood it made into a new Lot. |
+| **Mill output** | A Lot made by one Mill Job from bought or received wood. |
+| **2nd cut**, **3rd cut** | A Lot that was cut at the mill twice, three times, and so on. Tap it to see the trail. |
 | **Waste** | What a Mill Job took in minus what it made (m³ and %). |
 | **Adjusted** | Changed by Add Adjustment. |
 | **Reconciled** | Changed by locking a Stock In's unloading count (what really arrived). |
