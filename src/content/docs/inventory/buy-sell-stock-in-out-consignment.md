@@ -41,7 +41,7 @@ Words you will see on screen: **In stock** (really in the Lot) = **Held** (kept 
 1. Open **Stock Unit → New** (or **Inventory → Overview → Opening Stock** for stock you already have).
 2. Choose the **Direction**: **Stock In** (you are buying/receiving) or **Stock Out** (you are selling/sending). The Direction cannot be changed after the first save — if it is wrong, create a new Stock Unit.
 3. Pick the **Tally Layout**: **Standard Layout** (one product for the whole Stock Unit, chosen now) or **Flexible Layout** (each row has its own product, origin and quality; you pick them while tallying). The layout cannot be changed after saving either. Importing a file is only possible in Standard Layout.
-4. Fill Product (Standard), **Location** (the site where the wood is or is going from), and for a real delivery the Transport Mode and Transport ID (container or truck number). Opening stock needs no transport mode.
+4. Fill Product (Standard), **Location** (the site where the wood is or is going from), and for a real delivery the Transport Mode and Transport ID (container or truck number). For a road delivery the **vehicle number** and **expected delivery** are required; the **Driver Name** is optional. Opening stock needs no transport mode.
 5. Save, then fill the **Tallysheet** tab: Round = length and girth for each log; Square = thickness × width × length × pieces for each size. Save the rows.
 6. Add photos in the **Photos** tab if you want them (see "Photos" below).
 
@@ -92,6 +92,25 @@ Inventory → Overview → **Opening Stock**. A Stock Unit opens with Stock In c
 10. **Close** the Consignment when delivered and paid; **Lock** it if you want it protected.
 
 If you have not confirmed yet, you can still change or delete rows and the holds update at once; a deleted row releases its hold. On **Inventory → Stock in Hand**, "Held by open Stock Outs" lists unconfirmed Stock Outs that hold stock and has a **Release** button for a forgotten draft.
+
+### Choosing the product and size on a Stock Out row (Flexible Layout)
+
+**Pick the product.** Tap the **Product** cell of a row. A small window, **Row Product**, walks you through three steps: **Product**, **Origin** and **Quality**. On a phone it slides up from the bottom of the screen.
+- **Origin step:** type in the **Filter countries** box to narrow the list. **All origins** (the "?" explains it) means wood of any origin, taken from every country that has this product in stock.
+- The stock available is shown on the last step, so you know how much you can take before you press **Done**.
+
+**Change the product.** On a computer or tablet, tap the small **⇄** button in the Product cell. On a phone, tap the cell and pick another product. If the row already has a width, thickness, length or pieces typed, the app **asks first**, because those numbers belonged to the old product: **Change and clear** wipes them, **Keep it** changes nothing. Picking the same product again changes nothing.
+
+**Remove the product.** Use the **✕** in the Action column on a computer, the **···** menu on a phone, or **Clear product** inside the Row Product window. The same question appears when numbers are typed. The row stays, empty, so you can choose again.
+
+**Pick from stock.** In the size cells of a row, **Pick from stock** shows the sizes you really have for that product:
+- Sizes are listed by width, then thickness, then length.
+- Type in the **Filter sizes** box, for example `4x3x5`, `4 x 3` or `4*3`. Each number narrows the list from the left (width, then thickness, then length).
+- All sizes start **closed**. Tap the small **>** at the start of a size to see which batches hold it; tap a batch to see its details without leaving the window. **Expand all** and **Collapse all** open or close every size.
+- "Typed so far" shows the size you already wrote in the row. **Show all** lists every size; **Clear** removes the typed size from the row (the product and pieces stay).
+- On a phone, tapping the filter box opens the **on-screen number pad** (0-9, a dot, **×**, delete, **Clear** and **Done**) instead of the phone keyboard, so the sizes stay visible.
+
+**Quick view of a Stock Unit.** Tapping a Stock Unit code anywhere in Inventory opens a small card. **By size** shows the sizes in it; **All rows** lists the rows themselves, 200 at a time, with a search box (try `4x3x5`). Tap a row and the button changes to **Open the full tallysheet at row #N**, which opens the Stock Unit with that row selected. The Transport ID on the card and in the Stock Unit header copies when tapped. On the Stock Unit page, the **location** chip opens **Stock in Hand** filtered to that site.
 
 ## Consignment Status — What Each One Means
 
