@@ -76,6 +76,16 @@ Tally the load on a Stock Out as usual. When you press **Confirm Stock-Out**:
 
 The load always takes exactly the volume you tallied.
 
+### Which stock goes first, and the extra question
+
+If the same size is held by an off-cuts batch **and** by normal inventory, **Application Settings → Inventory Policy → Which stock goes first on a Stock Out** decides: **Off-cuts first** (the default) or **Inventory first**. With Off-cuts first, when the batch gives all it has and normal inventory finishes the row, the question asks where the extra pieces come from: **The batch covers all** (its guess is corrected by the difference) or **Inventory covers the extra** (the batch is not changed).
+
+Tap **How this is counted** in the question to see the numbers: what one piece measures, what the batch can give, which inventory batch gave the rest (and, when those pieces were cut from longer stock, how much really leaves stock). The **≈** sign means a volume is a guess. Tap **CBM** to switch to CFT.
+
+### Tap any code
+
+Batch, mill job, Stock Unit, consignment and off-cuts task codes are taps. One tap opens a quick view in place (a small box on a computer, a sheet on a phone) with a button to open the full screen. The quick view of a Stock Unit or a mill job also lists what is inside, per size (for a round tally: logs per girth class), and a consignment lists its Stock Units with a search. A finished off-cuts task shows the batches it made.
+
 ## Common problems
 
 - **No Off-cuts button:** the add-on is not on for your company, your company does not have the **Mill** module (new off-cuts come from sawing, so they need it; batches you already have stay), or you do not have the right to receive stock.

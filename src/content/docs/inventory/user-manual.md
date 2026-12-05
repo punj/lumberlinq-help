@@ -353,7 +353,7 @@ The same name and pills also appear on My Tasks, Live Floor, the job quick view,
 
 ## The Confirm Stock-Out Box
 
-**Confirm Stock-Out** (Stock Unit menu) first shows what will leave your stock: the Stock Unit code, the total volume and pieces, and for each product the batches the load is drawn from (**All** or **Partial**). After **Yes, Confirm** the stock is deducted and the tally is locked. For **Off-cuts**, see the Off-cuts article.
+**Confirm Stock-Out** (Stock Unit menu) first shows what will leave your stock: the Stock Unit code, the total volume and pieces, and for each product the batches the load is drawn from (**All** or **Partial**). After **Yes, Confirm** the stock is deducted and the tally is locked. Off-cuts batches show an **Off-cut** chip (and **≈** when the volume is a guess) and normal batches an **Inventory** chip; every batch code is a tap that opens its quick view. For **Off-cuts**, see the Off-cuts article.
 
 ## Common Problems and Fixes
 
