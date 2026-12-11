@@ -107,3 +107,17 @@ Press **View Details** on the answer to open the statement.
 - A batch created by hand (without a receipt entry) shows its first quantity as **Starting stock**.
 - Some entries have no piece count (for example a mill job started without pieces). The statement then says piece totals are indicative; CBM is always exact.
 - Filter mode shows up to the newest 500 batches — narrow the filter to see the rest.
+
+## The Stock Unit card
+
+For one Stock Unit the statement starts with a card: Transport ID and Stock Unit ID, product, HS code, origin, supplier, site, container, seal and BL (hidden for people who may not see them), **stock in** (rows, pieces, gross, allowances, net), **received** (date, batch, days in inventory) and **reconciliation** (counted, variance, who locked it and when). Every mill job line also shows **Sawn**, **Off-cuts** and **Off-cuts %**.
+
+## Job summary and its A4 export
+
+Open a finished mill job (Inventory, Mill Jobs). The **Job summary** shows a yield ring with three figures: **Sawn**, **Off-cuts** and **Waste** (stock in minus sawn minus off-cuts). Tap a figure to open its list. Under it, **The journey, from the start** follows the stock from the Stock Units to the sales.
+
+Press **Export** to get an A4 page. Choose **Colour** or **Black & white** (the black and white page uses patterns, so it reads on a mono printer), then **Print / Save as PDF**.
+
+## Quick Search
+
+Press **/** or use the search field in the header. It finds Stock Units (Transport ID, Stock Unit ID, container and seal where you may see them), mill jobs, batches and off-cuts, consignments, partners, products, loading sites and users, only what your rights allow. Numbers work too: type `659 pcs`, `23.8 cbm`, `840 cft`, or just a number. Under a result, **Quick view** opens a small card (its button opens the full page), and **Statement**, **Full Trace** and **Job summary** jump straight to those pages. A link ending in `?qs=SU-000764` opens Quick Search with that text.
