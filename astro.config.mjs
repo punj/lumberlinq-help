@@ -98,6 +98,13 @@ export default defineConfig({
           ],
         },
         {
+          label: 'Labels & Barcodes',
+          items: [
+            { label: 'User Manual', link: '/labels/user-manual/' },
+            { label: 'FAQ', link: '/labels/faq/' },
+          ],
+        },
+        {
           label: 'Products & Locations',
           items: [
             { label: 'User Manual', link: '/products/user-manual/' },

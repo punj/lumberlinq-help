@@ -40,7 +40,7 @@ Words you will see on screen: **In stock** (really in the Lot) = **Held** (kept 
 
 1. Open **Stock Unit → New** (or **Inventory → Overview → Opening Stock** for stock you already have).
 2. Choose the **Direction**: **Stock In** (you are buying/receiving) or **Stock Out** (you are selling/sending). The Direction cannot be changed after the first save — if it is wrong, create a new Stock Unit.
-3. Pick the **Tally Layout**: **Standard Layout** (one product for the whole Stock Unit, chosen now) or **Flexible Layout** (each row has its own product, origin and quality; you pick them while tallying). The layout cannot be changed after saving either. Importing a file is only possible in Standard Layout.
+3. **Stock Out only — pick the Tally Layout**: **Standard Layout** (one product for the whole Stock Unit, chosen now) or **Flexible Layout** (Square timber only; each row has its own product, origin and quality, and you pick them while tallying). The layout cannot be changed after saving. Importing a file is only possible in Standard Layout. A **Stock In** has no layout choice: it always uses one product for the whole unit.
 4. Fill Product (Standard), **Location** (the site where the wood is or is going from), and for a real delivery the Transport Mode and Transport ID (container or truck number). For a road delivery the **vehicle number** and **expected delivery** are required; the **Driver Name** is optional. Opening stock needs no transport mode.
 5. Save, then fill the **Tallysheet** tab: Round = length and girth for each log; Square = thickness × width × length × pieces for each size. Save the rows.
 6. Add photos in the **Photos** tab if you want them (see "Photos" below).
