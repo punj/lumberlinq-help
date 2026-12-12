@@ -35,6 +35,19 @@ Under **Settings → How strict, per step**, each step (Tally row, Receiving, Di
 
 Start with Optional. Move a step to Warn or Block only when your team is used to the labels.
 
+## Labels on a tally (phone)
+
+On a Stock Unit tally with labels switched on, every saved row has a **Label** cell. It shows the label number without the letters and leading zeros (the label `L-020101` shows as `20101`; a row with two labels shows `20102 +1`).
+
+- **Tie a label to a row:** in the Label cell of a saved row without a label, tap the small teal camera and scan the label. A grey camera means the row is not saved yet: tap **Save** first.
+- **Scan sheet:** a small sheet opens at the bottom and the tally stays visible above it. The row being scanned is highlighted. After each scan it moves to the next row without a label by itself. **Undo** takes the last label off its row (the label can be used again), **Skip** moves on, **Jump** goes to a row number, **Done** closes. Tap the handle at the top of the sheet (or drag it up) for a full-screen camera.
+- **No wrong row:** while the sheet is open, tapping tally cells does nothing, so scrolling cannot pick another row.
+- **Camera button in the label bar:** starts at the first row that has no label.
+- **Show or hide the column:** open the column list ("items selected") and tick or untick **Label**. It is remembered on that phone only.
+- **Refused scans:** the amber chip counts scans from the last 7 days that were refused because the label was already on another row. Tap it to see which label, when and by whom.
+- **Label options for this unit** (the menu in the label bar): labels per row, which label design to use, and whether to print when a row is saved. Each can follow the company setting.
+
+## Label sheets
 ## Label sheets
 
 In the label designer switch on **Print on ready-made label sheets**. Choose the paper (A4, A5, A3, Letter, Legal, Tabloid or your own size), portrait or landscape, and a layout. **Fine-tune** holds margins, gaps and a printer shift. Print the **test page** (a ruler and numbered boxes) once to fix any shift. When printing, tap the first free label on the picture of the sheet to start there, so a half-used sheet is not wasted.
@@ -54,3 +67,26 @@ With the RFID add-on you can link a tag to a label, paste a list of tag numbers 
 ## Scanning a LumberLinq link
 
 Scanning a LumberLinq QR link (a shared tally, a Full Trace page or a measurer check page) tells you what it is and shows an **Open it** button.
+
+## Track every log while sawing
+
+This is an **optional extra add-on**. It is off until your LumberLinq contact switches it on, and then it is off by default, so nothing changes for you unless you choose it.
+
+When a mill job has it on, the sawyer **scans the label of each log before sawing it**. Every piece he makes is linked to that log. You then see what each log gave.
+
+**Switch it on**
+1. Go to **Labels > Settings** and turn on **Track every log while sawing**. This is the default for all new mill jobs (owner or admin).
+2. For one job, open the job on **Mill Jobs** and choose **Company default**, **Yes** or **No** in the row **Track every log**. A supervisor, manager or admin can do this **before Start**. After Start it is locked (an admin can still change it).
+
+**At the machine**
+1. A bar above the size cards says **Scan the log you are sawing**. Scan the log label.
+2. Tap the sizes as the pieces come out. The bar shows the log, its volume in, and the pieces and volume out.
+3. When the next log goes on, tap **Next log** and scan it.
+4. If you tap a piece before scanning a log, a warning asks you to **Scan a log now**. A small link **Continue without a log** lets you go on; those pieces are kept under "No log" and the warning returns after 2 minutes.
+5. Tap **Details** to see the logs of this job with in, out and yield.
+
+On a Round to Round job the same bar sits above the round grid, and each saved row is linked to the log being sawn. The **Grid** layout does not link pieces to a log, so the assigned operator does not see it on such a job.
+
+**The owner's report**
+
+On **Mill Jobs**, tap **Log yield**. Choose 7, 30, 90 or 365 days. You see the yield by machine, by girth band and by grade, and the logs with the lowest yield first. The share of pieces that have a log is shown too, so you know how complete the numbers are.

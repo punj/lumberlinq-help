@@ -23,6 +23,23 @@ A supervisor taps the override and gives a reason, or you change that step to **
 
 Your company may not have the **Barcode and QR** add-on yet, or your user may not have the Labels permission. Ask your admin.
 
+## Why is the camera in my Label cell grey?
+
+The row is not saved yet. A label can only be tied to a saved row. Tap **Save**, and the camera turns teal.
+
+## How do I undo a label I scanned onto the wrong row?
+
+In the phone scan sheet tap **Undo**. The label comes off the row and can be used again.
+
+## What is the amber number next to the label count?
+
+Scans from the last 7 days that were refused because the label was already on another row. Tap it for the list.
+
+## Can I hide the Label column?
+
+Yes. In the column list ("items selected") untick **Label**. This is remembered on that phone only.
+
+## Does Bluetooth printing work in the browser?
 ## Does Bluetooth printing work in the browser?
 
 It needs the newest phone app.
