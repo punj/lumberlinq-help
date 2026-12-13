@@ -260,3 +260,5 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 - 2026-12-13 · labels/user-manual.md "Track every log while sawing" · public/screenshots/labels/log-tracking-settings.png · https://app.lumberlinq.com/labels (Settings tab, the switch Track every log while sawing, company with the add-on)
 - 2026-12-13 · labels/user-manual.md "Track every log while sawing" · public/screenshots/labels/log-tracking-bar.png · https://app.lumberlinq.com/new-tallysheet (operator size cards of a Round to Square job with tracking on; bar with a log scanned) - NOT for videos or tutorials: the operator screen stays a surprise
 - 2026-12-13 · labels/user-manual.md "The owner's report" · public/screenshots/labels/log-yield-report.png · https://app.lumberlinq.com/inventory/processing (Log yield button, report dialog with data)
+
+- 13 Dec 2026: how-stock-moves.md > "Choosing the batch on a Stock Out" (text only; screenshots later: Stock Out chip + picker, Flexible "Use this batch", short-batch banner). Live URL: app.lumberlinq.com Stock Unit (Stock Out).

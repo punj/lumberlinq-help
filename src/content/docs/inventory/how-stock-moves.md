@@ -117,6 +117,17 @@ You can also decide this at the moment you receive the unit, instead of moving i
 
 A Lot made this way cannot be merged back into another Lot.
 
+### Choosing the batch on a Stock Out (optional)
+
+Normally a Stock Out takes the **oldest batch first** by itself. If you want a Stock Out to take from a batch you choose, a company admin switches on **Choose the batch on Stock Out** (Application Settings → Inventory Policy). It is being switched on step by step: if you do not see the switch, it is not available for your company yet. With it off, nothing changes.
+
+- **Whole Stock Out:** on an open Stock Out, tap the chip **Batch: Oldest first**, then pick a batch. The list shows each batch's nickname and how much is free, and marks the **Oldest** one and any batch **Made for this order**. To go back, choose **Oldest first (clear my choice)**.
+- **One row (Flexible layout):** save the row, open the Stock Picker, open a size's batch list and tap **Use this batch**. A row's own choice beats the whole-Stock-Out choice.
+- **Hold and Confirm:** the hold and the stock taken come from the chosen batch only. The Confirm box and the In/Out ledger say the batch was chosen.
+- **If the chosen batch is short:** LumberLinq never swaps it silently. You see how much is free and two buttons: **Take the rest oldest first and confirm** (the missing part comes from the oldest batches and is marked as topped up) or **Pick another batch**.
+
+A choice lasts only until the Stock Out is confirmed, emptied, or its holds are released.
+
 ## Stock Out — Hold, Sold, Locked
 
 | Step | What you do | What happens to stock |
