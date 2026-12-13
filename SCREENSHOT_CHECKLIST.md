@@ -262,3 +262,5 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 - 2026-12-13 · labels/user-manual.md "The owner's report" · public/screenshots/labels/log-yield-report.png · https://app.lumberlinq.com/inventory/processing (Log yield button, report dialog with data)
 
 - 13 Dec 2026: how-stock-moves.md > "Choosing the batch on a Stock Out" (text only; screenshots later: Stock Out chip + picker, Flexible "Use this batch", short-batch banner). Live URL: app.lumberlinq.com Stock Unit (Stock Out).
+- 13 Dec 2026: how-stock-moves.md > "One container, many trucks (optional)" (text only; screenshots later: Receive dialog with Keep open tick, Open for more loads panel with grey rows and Truck labels, Receive new rows dialog). Live URL: app.lumberlinq.com Stock Unit (Stock In, received and kept open).
+- 13 Dec 2026: how-stock-moves.md > master switch Advanced stock handling (screenshot later: Inventory Policy list). Live URL: app.lumberlinq.com/settings/application

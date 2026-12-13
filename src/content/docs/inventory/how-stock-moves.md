@@ -128,6 +128,8 @@ Normally a Stock Out takes the **oldest batch first** by itself. If you want a S
 
 A choice lasts only until the Stock Out is confirmed, emptied, or its holds are released.
 
+In Application Settings → Inventory Policy, **Advanced stock handling** is one switch that turns on or off the three advanced options together (specific Stock Units to the mill, Stock Units that stay open for more trucks, and choosing the batch on Stock Out). You can still change each one by itself below it.
+
 ## Stock Out — Hold, Sold, Locked
 
 | Step | What you do | What happens to stock |
@@ -139,6 +141,23 @@ A choice lasts only until the Stock Out is confirmed, emptied, or its holds are 
 | 5. A mistake found later | **Add Adjustment** on that Stock Out's line: "Sent less than recorded" or "Sent more than recorded". | A new adjustment line on that Lot and size. The Stock Out's rows and the consignment / invoice totals stay as they were — fix those separately. |
 
 **Stock In works the same way:** its rows can change until it is **received** into a Lot. After that they are locked, and corrections go through **Reconciliation** or **Add Adjustment**.
+
+### One container, many trucks (optional)
+
+Some suppliers fill one container over many truck trips, and you want to start sawing while the trucks are still arriving. Normally a Stock In locks the moment you receive it. With **Allow Stock Units to stay open for more loads** switched on (Application Settings → Inventory Policy), you can keep the Stock Unit open instead. It is being switched on step by step: if you do not see the switch, it is not available for your company yet. With it off, nothing changes.
+
+1. **Receive and keep open:** tally the first truck, then press **Receive** and tick **Keep open for more trucks**. The stock goes into inventory. The Stock Unit shows **Open for more loads** with the number of trucks, rows and m³ received so far.
+2. **Received rows are sealed:** they turn grey and can no longer be edited or deleted, by anyone. The container's details (supplier, transport) are closed too.
+3. **Next truck:** add its rows and save. The panel says how many new rows are not received yet.
+4. **Receive new rows:** type the truck number and what the delivery note says (both optional, only recorded for you). Only the new rows go into stock. Rows are grouped as **Truck 1, Truck 2, Truck 3** automatically.
+5. **Container full:** press **Lock**. Everything locks as a normal Stock Unit. **Reconciliation** is only possible after the Lock, because it counts the whole container.
+
+Good to know:
+- Save the tally first. **Receive new rows** only takes saved rows.
+- A mistake in a received row is corrected with **Add Adjustment** on the In/Out ledger, never by editing the row.
+- The price of the Stock Unit follows its saved rows, so it grows as trucks are added.
+- Receiving needs an internet connection.
+- If your company admin later switches the setting off, units that are already open stay protected.
 
 ## Words You See on the Screens
 
