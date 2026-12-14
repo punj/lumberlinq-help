@@ -13,7 +13,9 @@ With it you can print labels (QR code or barcode) for logs and stacks, scan them
 
 ## Where is it?
 
-Open **Labels**. The tabs are **Overview**, **Rolls and numbers**, **Templates**, **Extra fields**, **Print history** and **Settings**. Every Labels screen has a round **?** button. It opens a short help with numbered steps and an example.
+Open **Labels**. The tabs are **Overview**, **Rolls and numbers**, **Templates**, **Extra fields**, **Print history** and **Settings**. On **Overview**, the first tile shows the **unused numbers on rolls**, with the number of labels in use under it. **Recent scans** shows who scanned each code and what it was (a label, a job card, a Stock Unit, a batch or a consignment).
+
+**Make labels now** (shown while you have no roll yet) makes 50 log labels on your first log design in one tap and downloads the PDF. If you have no design yet, it opens the normal **Make a roll** window instead. Every Labels screen has a round **?** button. It opens a short help with numbered steps and an example.
 
 ## The three working modes
 
@@ -27,7 +29,13 @@ Open **Labels → Settings → Working modes**. You can switch on more than one.
 
 ## How strict should it be?
 
-Under **Settings → How strict, per step**, each step (Tally row, Receiving, Dispatch, Stock-take, Mill job) has three levels:
+Under **Settings → How strict, per step**, pick one way of working at the top and you are done:
+
+- **Simple**: nothing is required. Scanning is a help, never a gate.
+- **Careful**: a missing label is pointed out, but you can always carry on.
+- **Strict**: Receiving and Dispatch stop until a supervisor gives a reason; the other steps warn.
+
+Tap **Advanced** to set each step on its own. If you set the steps one by one so that they match none of the three, Advanced opens by itself and no way of working is shown as chosen. Each step (Tally row, Receiving, Dispatch, Stock-take, Mill job) has three levels:
 
 - **Optional**: nothing is checked. This is where every step starts.
 - **Warn**: the user is told when a label is missing, but can carry on.

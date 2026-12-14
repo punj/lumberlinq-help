@@ -266,3 +266,5 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 - 13 Dec 2026: how-stock-moves.md > master switch Advanced stock handling (screenshot later: Inventory Policy list). Live URL: app.lumberlinq.com/settings/application
 - 2026-12-14 · inventory/codes-and-nicknames, "The Saved screen" · public/screenshots/inventory/saved-screen.png · https://app.lumberlinq.com/inventory/overview (save a batch with a nickname; phone sheet and computer card; not taken yet)
 - 2026-12-14 · inventory/codes-and-nicknames, "Recent saves" · public/screenshots/inventory/recent-saves.png · https://app.lumberlinq.com/inventory/overview (bell panel, Recent saves; not taken yet)
+2026-12-14 · labels/user-manual.md "How strict should it be?" · public/screenshots/labels/settings-presets.png · https://app.lumberlinq.com/labels (Settings tab, Simple/Careful/Strict, Advanced closed; Root or admin with the add-on) · new Simple/Careful/Strict choice
+2026-12-14 · labels/user-manual.md "Where is it?" · public/screenshots/labels/overview-tiles.png · https://app.lumberlinq.com/labels (Overview tab, unused numbers tile and Recent scans with Who column) · new tile and column
