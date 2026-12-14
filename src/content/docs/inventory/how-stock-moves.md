@@ -148,8 +148,8 @@ Some suppliers fill one container over many truck trips, and you want to start s
 
 1. **Receive and keep open:** tally the first truck, then press **Receive** and tick **Keep open for more trucks**. The stock goes into inventory. The Stock Unit shows **Open for more loads** with the number of trucks, rows and m³ received so far.
 2. **Received rows are sealed:** they turn grey and can no longer be edited or deleted, by anyone. The container's details (supplier, transport) are closed too.
-3. **Next truck:** add its rows and save. The panel says how many new rows are not received yet.
-4. **Receive new rows:** type the truck number and what the delivery note says (both optional, only recorded for you). Only the new rows go into stock. Rows are grouped as **Truck 1, Truck 2, Truck 3** automatically.
+3. **Next truck:** add its rows and save. The panel says how many new rows are not received yet. The bar at the bottom shows an amber **+4 new** chip, and every volume figure in it has a small amber dot: those totals already include the new rows, which are not in stock yet. Tap **+4 new** to see Received, New and Total side by side (rows, pieces, net CBM, net CFT). On a wide screen the CBM and CFT chips also show the split, for example 0.207 + 0.272 = 0.479.
+4. **Add the rows to stock:** press the button at the top right of the panel (**Add 4 rows to stock**; the same action is **Receive new rows** in the ⋮ menu). It is greyed and reads **No new rows** when there is nothing new. Type the truck number and what the delivery note says (both optional, only recorded for you). Only the new rows go into stock. Rows are grouped as **Truck 1, Truck 2, Truck 3** automatically.
 5. **Container full:** press **Lock**. Everything locks as a normal Stock Unit. **Reconciliation** is only possible after the Lock, because it counts the whole container.
 
 Good to know:
