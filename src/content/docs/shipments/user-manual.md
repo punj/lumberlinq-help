@@ -130,6 +130,12 @@ Use the Documents tab to maintain consignment document numbers and upload files.
 
 ![Documents tab](/screenshots/shipments/shipments-12-documents-tab.png)
 
+### Paper details (type, issued by, valid until)
+
+For papers kept under **Other Documents** (for example a fumigation or legality certificate), tap the **calendar button** on the file row to add **Type of paper** (pick one such as FSC, PEFC, CITES or Legality certificate, or type your own; the list grows with what your company types), **Issued by** and **Valid until**. All three are optional and never stop you saving. The file row then shows the type and the valid-until date, and a red **Expired** once the date has passed.
+
+On the dashboard, **Needs your attention** shows a line when a paper has expired, or will expire within 30 days. Tap it to open that consignment. This needs Consignments in your plan.
+
 ## Financials and Payments
 
 The Financials & Payments tab tracks invoice value, currency, insurance, freight terms, payment terms, due date, payment status, and payment history.

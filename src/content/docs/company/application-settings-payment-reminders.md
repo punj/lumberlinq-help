@@ -38,3 +38,7 @@ Two things happen once Payment Reminders is turned on:
 ## Who Receives the Report
 
 Anyone who is an Administrator, or who holds **Financial Health** access under **Company → Access Control**, receives the daily report automatically — no separate recipient list to manage.
+
+### Yard lines in the report
+
+If your plan includes **Mill**, the daily report e-mail also has a short **Yard** block: Mill jobs finished in the last 24 hours with their outturn, machines running, idle machines, and machines out of service. Only people who have both **Financial Health** and **Inventory** access see it. It is sent by e-mail only; the push message stays about payments. If nothing happened and no machine is set up, the block is left out.
