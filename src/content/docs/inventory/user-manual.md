@@ -270,6 +270,23 @@ On a **phone** the screen fills the whole display: the sections sit one under an
 
 ![New processing run — select input Stock Units](/screenshots/reports/inventory-07-processing-wizard-input-tus.png)
 
+## Scan Logs Into a Mill Job (New)
+
+Don't know the volume, only the logs? Scan them and LumberLinq adds up the volume and pieces for you. This needs the **Barcode / QR** or **RFID / NFC** add-on. Without it the New Mill Job form stays as before.
+
+1. Open **Inventory → Mill Jobs → New Mill Job** and pick the input batch.
+2. Under **What goes in?** choose **Scan logs** (the other choice is **CBM**; it is one or the other).
+3. Scan each log with the camera or a hand scanner, or type the code and press Enter. Each log shows its girth, length and volume, then **Saved**.
+4. Fill in the mill and the rest, then **Next**.
+
+Good to know:
+- **Nothing is lost.** The job is saved as a draft at your first scan. If you close the window, the draft stays in Mill Jobs and you can continue it.
+- **Volume is locked while logs are scanned.** To type a volume instead, remove the scanned logs first.
+- **A code is refused** with the reason: not a label of your stock, label not on a log yet, already in another open job, or more than the batch has free. A warning can be accepted with **Add anyway**.
+- **Other screens update by themselves**, so a supervisor sees the logs arrive.
+- **After sawing starts**, the list is locked. An admin (or someone allowed to run any job) can tap **Correct the input**, give a reason, and the change is written in the job history and the operator is told. A log that already has sawn pieces cannot be removed.
+- **When you finish the job**, logs that were never sawn can be returned to the batch.
+
 ## Mill Operators
 
 Processing runs can be assigned to a Mill Operator — open **Inventory → Operators** to manage your roster. See the Mill Operators & Custom-Made Processing guide for the full operator workflow.
