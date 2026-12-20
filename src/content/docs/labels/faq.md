@@ -39,7 +39,14 @@ Scans from the last 7 days that were refused because the label was already on an
 
 Yes. In the column list ("items selected") untick **Label**. This is remembered on that phone only.
 
-## Does Bluetooth printing work in the browser?
+## My supplier's sheet has label numbers. Do I have to type them?
+
+No. Import the file and pick that column as **Supplier label**. See **Supplier labels: count by scanning** in the Labels user manual. It is being switched on step by step.
+
+## Why can I not press Finish when counting by scan?
+
+The unit must be received into inventory first. Finish is also off when the unit already has an unloading count, or its stock is already milled or sold.
+
 ## Does Bluetooth printing work in the browser?
 
 It needs the newest phone app.

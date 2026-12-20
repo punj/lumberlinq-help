@@ -55,7 +55,42 @@ On a Stock Unit tally with labels switched on, every saved row has a **Label** c
 - **Refused scans:** the amber chip counts scans from the last 7 days that were refused because the label was already on another row. Tap it to see which label, when and by whom.
 - **Label options for this unit** (the menu in the label bar): labels per row, which label design to use, and whether to print when a row is saved. Each can follow the company setting.
 
-## Label sheets
+## Supplier labels: count by scanning
+
+Use this when your **supplier has already stuck a number on each piece or pack** and sends a tallysheet with those numbers. You then count a truck by scanning.
+
+It works on a **Stock In** unit of **sawn timber**, and needs the **Barcode and QR** add-on. It is being switched on step by step: if you do not see **Scan packs**, your company does not have it yet.
+
+**1. Import the supplier's tallysheet**
+1. Open the Stock Unit and tap **Import**.
+2. On **Match columns**, pick your file's label column as **Supplier label**.
+3. The preview shows that lines of the same size are joined, and every label is kept. A number used on two lines counts as one pack, and you are told.
+
+On the tally, a joined line shows **12 labels** (or the number itself when there is only one). Tap it to see each piece, search a number, and, once counting has started, see whether it is good, has a problem or is missing.
+
+- **One label per piece:** one scan counts one piece.
+- **One label on a pack:** one scan counts the whole pack.
+
+**2. Scan**
+1. Open **Reconciliation**, choose **Scan packs** and tap **Scan**.
+2. A good piece needs nothing more: scan the next one.
+3. A problem: tap it (Cracked, Wet, Bent and so on). One piece has one problem. On a pack, tap once for each bad piece. **Undo** takes a scan back.
+4. Scanning the same label again says **Already scanned** and changes nothing.
+
+Choose **Option 1: roomy** or **Option 2: compact**. Your choice is remembered on that device.
+
+**3. Finish**
+You can scan before the unit is received, but **Finish** needs **Receive into Inventory** first.
+1. Tap **Finish**. Enter how many pieces are short in any pack, and tick **It is here** for a label you could not scan.
+2. For the rest choose **All others are here** or **Mark them missing**.
+3. LumberLinq writes the unloading tally for you.
+
+The result is shown size by size. **Damaged pieces stay in stock. Short and missing pieces do not.** **Excel for the supplier** gives you a file to send back.
+
+**Good to know**
+- Finish is off if the unit already has an unloading count, or its stock is already milled or sold. To count again, delete the unloading rows first.
+- If you change the pieces on a line after importing, you are warned before Finish.
+
 ## Label sheets
 
 In the label designer switch on **Print on ready-made label sheets**. Choose the paper (A4, A5, A3, Letter, Legal, Tabloid or your own size), portrait or landscape, and a layout. **Fine-tune** holds margins, gaps and a printer shift. Print the **test page** (a ruler and numbered boxes) once to fix any shift. When printing, tap the first free label on the picture of the sheet to start there, so a half-used sheet is not wasted.
