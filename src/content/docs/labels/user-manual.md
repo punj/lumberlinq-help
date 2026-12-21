@@ -113,7 +113,9 @@ On a **Stock Out** tally you can fill the rows by scanning the labels of the woo
 A number printed by your supplier also works (if you imported the supplier list on the received Stock Unit): it adds the size and pieces of that pack. If the same number is on more than one pack or size, you are told, and you scan the LumberLinq label or add the rows by hand.
 4. Tap **Add to tallysheet**. One row per size is added, with the pieces counted. Check the rows and **Save** as always.
 
-Scan to load needs a connection. It does not yet warn you when the same label was already loaded on another Stock Out.
+If a label was already added to a Stock Out before, the row turns amber and says which Stock Unit it was loaded on, with an **Add anyway** button. It only warns: nothing is blocked, and nothing is added until you tap **Add anyway**.
+
+Scan to load needs a connection.
 
 ## Label sheets
 
