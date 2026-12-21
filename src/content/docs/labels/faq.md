@@ -50,3 +50,15 @@ The unit must be received into inventory first. Finish is also off when the unit
 ## Does Bluetooth printing work in the browser?
 
 It needs the newest phone app.
+
+## A supplier's label has a link or text in it. Will it scan?
+
+Yes. LumberLinq looks for a number from your supplier list inside what was scanned. If it cannot read a label, count that pack by hand. After 3 look-alike labels it offers **Set up Smart Read** (company admin) or **Contact support** with photos of at least 3 labels.
+
+## What does "This number is not on the supplier list" mean?
+
+The label was read, but its number is not on the list you imported. Check the number or the list. Nothing is wrong with the label.
+
+## Where is Scan to load?
+
+On a Stock Out tallysheet: label bar, **three dots**, **Scan to load**. It needs a connection.

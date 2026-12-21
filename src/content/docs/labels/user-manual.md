@@ -91,6 +91,30 @@ The result is shown size by size. **Damaged pieces stay in stock. Short and miss
 - Finish is off if the unit already has an unloading count, or its stock is already milled or sold. To count again, delete the unloading rows first.
 - If you change the pieces on a line after importing, you are warned before Finish.
 
+## Labels that carry more than a number
+
+Some suppliers print a web link or extra text in the QR code, not just the number. When you count by scanning, LumberLinq reads these for you (**Smart Read**). It looks for a number from the supplier's list inside what was scanned, so you do nothing different.
+
+- **"This number is not on the supplier list."** The label was read, but its number is not on the list you imported. Check the number, or the list.
+- **"Could not read this label."** Count that pack by hand, or scan another. If this happens with 3 or more labels that look alike, a banner offers help:
+  - **Set up Smart Read** (company admin): the screen shows what the label says. Tap the number printed on the pack and press **Teach Smart Read**. From then on, labels like this one are read, and the labels you could not read are counted again at once. It works for your company straight away. LumberLinq support checks it and, once approved, it also helps other companies.
+  - **Contact support**: send at least 3 clear photos of the supplier's labels. Support sets up the reading for you.
+  - **Hide** puts the banner away.
+- A label that holds two different numbers from the list is never guessed: it is not counted.
+- Smart Read needs a connection. With no signal, long labels are checked in the usual way and may be refused.
+
+## Scan to load (Stock Out)
+
+On a **Stock Out** tally you can fill the rows by scanning the labels of the wood you are loading.
+
+1. Open the Stock Out tallysheet. In the label bar tap the **three dots** and choose **Scan to load**.
+2. Scan each label (camera, hand scanner) or type its number and tap **+**. A good label shows its size and pieces in green. The same label twice is not added twice.
+3. A wrong scan tells you why: not in your company, cancelled or replaced, no wood linked to it, a label of this same sheet, or the wood has no full size. The bin icon takes a scanned label back out.
+A number printed by your supplier also works (if you imported the supplier list on the received Stock Unit): it adds the size and pieces of that pack. If the same number is on more than one pack or size, you are told, and you scan the LumberLinq label or add the rows by hand.
+4. Tap **Add to tallysheet**. One row per size is added, with the pieces counted. Check the rows and **Save** as always.
+
+Scan to load needs a connection. It does not yet warn you when the same label was already loaded on another Stock Out.
+
 ## Label sheets
 
 In the label designer switch on **Print on ready-made label sheets**. Choose the paper (A4, A5, A3, Letter, Legal, Tabloid or your own size), portrait or landscape, and a layout. **Fine-tune** holds margins, gaps and a printer shift. Print the **test page** (a ruler and numbered boxes) once to fix any shift. When printing, tap the first free label on the picture of the sheet to start there, so a half-used sheet is not wasted.

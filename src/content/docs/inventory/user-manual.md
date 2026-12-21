@@ -287,6 +287,16 @@ Good to know:
 - **After sawing starts**, the list is locked. An admin (or someone allowed to run any job) can tap **Correct the input**, give a reason, and the change is written in the job history and the operator is told. A log that already has sawn pieces cannot be removed.
 - **When you finish the job**, logs that were never sawn can be returned to the batch.
 
+## Photos of a Mill Job
+
+Anyone working on a mill job can add photos to it: the supervisor and the operator.
+
+- **Supervisor:** open the job and tap **Job photos**. The job's tallysheet opens with the Photos window already open.
+- **Operator:** on the operator screen tap the small **three dots** button next to the sliders, then **Photos**. The same menu has **Labels** (the labels of this job; its own menu prints missing labels and sets up the printer).
+- **Grid view:** in the label bar, tap the **three dots** and choose **Photos**.
+
+All three open the same window, so the photos are in one place for the job.
+
 ## Mill Operators
 
 Processing runs can be assigned to a Mill Operator — open **Inventory → Operators** to manage your roster. See the Mill Operators & Custom-Made Processing guide for the full operator workflow.
