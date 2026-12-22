@@ -276,3 +276,5 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 2026-12-21 · labels/user-manual.md "Scan to load (Stock Out)" · public/screenshots/labels/scan-to-load.png · https://app.lumberlinq.com/stock-units (open a Stock Out tally, label bar three dots, Scan to load; not taken yet)
 2026-12-21 · inventory/user-manual.md "Photos of a Mill Job" · public/screenshots/inventory/mill-job-photos.png · https://app.lumberlinq.com/inventory/mill-jobs (job card Job photos button, and the operator screen three-dots menu; not taken yet)
 2026-12-21 · tally-sheets/user-manual.md "Photos tab: loading and unloading" · public/screenshots/tally-sheets/photos-stages.png · https://app.lumberlinq.com/stock-units/view?transportId=<unit> (Photos tab, Loading time and Unloading sections; not taken yet)
+
+2026-12-22 · ai-connections/faq.md "How do I connect?" · public/screenshots/ai-connections/connect-page.png · https://app.lumberlinq.com/ai-connections (consent page of a new connection; not taken yet)
