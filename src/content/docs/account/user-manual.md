@@ -113,7 +113,7 @@ Choose which notification categories can buzz your phone or browser. Turning a c
 | Team invites | When someone invites you to a team, or your invite is accepted or declined |
 | Security alerts | Login and account security notices (critical alerts like a password change are always sent regardless of this setting) |
 | Billing & payments | Subscription renewals, payment reminders, and invoices |
-| Shipments | Updates on your shipments and consignments |
+| Consignments | Updates on your consignments |
 | Tally sheets | Updates on tally sheets you're working on |
 | Inventory & processing | Stock movements and mill or processing updates |
 | Products, partners & locations | Changes to products, business partners, or locations |

@@ -90,7 +90,7 @@ The first time you land on a main app page after logging in, LumberLinq walks yo
 
 ![Product Tour — first step](/screenshots/platform-basics/platform-basics__product-tour-step__01.png)
 
-Many individual pages — Dashboard, Shipments, Tally Sheet, Reports, Business Partner, Products, Loading Site, Users, each of the four Inventory pages, RBAC Settings, and Subscription Management — also show their own short walkthrough the first time you open that page, pointing out the buttons and sections specific to that screen.
+Many individual pages — Dashboard, Consignments, Tally Sheet, Reports, Business Partner, Products, Loading Site, Users, each of the four Inventory pages, RBAC Settings, and Subscription Management — also show their own short walkthrough the first time you open that page, pointing out the buttons and sections specific to that screen.
 
 **Replay the tour anytime:** click the **?** help icon in the header (it has a subtle pulse until you've seen the tour for the first time) or open your profile menu and click **Product Tour** — both restart the same header walkthrough from the beginning, even if you've already seen or dismissed it before.
 

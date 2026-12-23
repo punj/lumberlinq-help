@@ -1,6 +1,6 @@
 ---
 title: Inventory — User Manual
-description: Tracking timber stock from receipt through processing to shipment in LumberLinq.
+description: Tracking timber stock from receipt through processing to consignment in LumberLinq.
 ---
 
 *Also searched as: stock levels, yard stock, quality grade, resaw, custom cut, transport unit, mill inventory, stock in, stock out, receiving, dispatch, movement log, chain, lot, in-out.*
@@ -73,7 +73,7 @@ Every batch of stock shown in Overview got there one of three ways. Which way de
 
 **Good to know — order doesn't matter.** You can receive a delivery into inventory before its Consignment is created, or link the Consignment first and receive later — both work. If you receive first, the batch will show no Supplier/Purchase Date/Payment at that point (correctly — no Consignment exists yet). The moment you link that same delivery to a real Consignment afterward, those details appear automatically on the batch — you never have to redo the receipt or edit anything by hand.
 
-**Where to see these details:** open **Inventory → Overview**, click any batch card to open its detail popup. Supplier and Origin (when set) show near the top. Purchase Date and Payment (for Consignment-linked deliveries) show further down, under "Purchased from." Payment status is only visible to Admins or staff with Shipment access — everyone else still sees Supplier, Origin, and Purchase Date.
+**Where to see these details:** open **Inventory → Overview**, click any batch card to open its detail popup. Supplier and Origin (when set) show near the top. Purchase Date and Payment (for Consignment-linked deliveries) show further down, under "Purchased from." Payment status is only visible to Admins or staff with Consignment access — everyone else still sees Supplier, Origin, and Purchase Date.
 
 **A fourth way, from the mill itself:** a batch produced by a completed Processing Run (see "Processing" below) is labelled **Mill Output** — it was never bought or hand-typed, so Supplier/Purchase Date/Payment don't apply to it, same reasoning as the other methods above.
 
@@ -111,7 +111,7 @@ It's not a separate page of its own — you won't find it in the main menu. To s
 A chain can show, depending on that lot's own history:
 - **Earlier generations** — every source lot and the processing run that produced each one, all the way back to the original receipt; the oldest one also shows its own Batch Type badge and, if it came from a real purchase, its Supplier/Purchase Date/Payment
 - **This Lot** — the batch you're looking at, with how much was received and how much is still remaining
-- **Dispatches** — shipments this lot's stock went out on
+- **Dispatches** — consignments this lot's stock went out on
 - **Output Lots** — if this lot was itself re-sawn into something else, the new lot(s) that came out of it
 
 A lot with no upstream source and no downstream activity yet will just show as new, unprocessed stock — that's normal, not an error.
@@ -133,10 +133,10 @@ Above the lots there is a **Classic | New** switch. Your choice is saved on your
 
 The chips (All, Free to mill, At the Mill, From the Mill, Needs Attention, Finished), the Product and Round / Square filters, the search box and the sort work as in Classic and give the same batches. The **m³ | CFT** switch changes the numbers and is saved on your login too.
 
-**Shipments and the family in the details.** For a batch that was received from deliveries, the details show a **Shipments** list: for each shipment its BL (or "Shipment 2" when BL numbers are hidden), when it departs and arrives (ETD and ETA, only for people who can see shipments), and how much of its wood is still in the batch ("119 CFT left of 119"). Five show first; **Show all** opens the rest. People with the Full Trace right also get **Show the family**: the batches this one was made from, this batch, and the batches it became (with the mill job in between).
+**Consignments and the family in the details.** For a batch that was received from deliveries, the details show a **Consignments** list: for each consignment its BL (or "Consignment 2" when BL numbers are hidden), when it departs and arrives (ETD and ETA, only for people who can see consignments), and how much of its wood is still in the batch ("119 CFT left of 119"). Five show first; **Show all** opens the rest. People with the Full Trace right also get **Show the family**: the batches this one was made from, this batch, and the batches it became (with the mill job in between).
 
 
-**Supplier, pieces and the oldest wood.** Each batch line shows its supplier, and the details show it too. The supplier is the one typed on the batch; when none was typed, the one named on its consignment. Typing a supplier's name in the search box finds the batches it delivered. In the Shipments list each shipment also shows the pieces still left ("569 CFT left of 923 · 1,009 pcs left"; pieces are left out when they were never recorded), and the details say **Oldest wood left**: the date the oldest wood still in the batch arrived. It tells you what to mill first.
+**Supplier, pieces and the oldest wood.** Each batch line shows its supplier, and the details show it too. The supplier is the one typed on the batch; when none was typed, the one named on its consignment. Typing a supplier's name in the search box finds the batches it delivered. In the Consignments list each consignment also shows the pieces still left ("569 CFT left of 923 · 1,009 pcs left"; pieces are left out when they were never recorded), and the details say **Oldest wood left**: the date the oldest wood still in the batch arrived. It tells you what to mill first.
 
 
 

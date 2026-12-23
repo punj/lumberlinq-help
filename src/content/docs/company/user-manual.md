@@ -52,7 +52,7 @@ Both are saved independently of the main company form — toggling either takes 
 
 Open **Main Menu → Company → Branding**. Custom branding is available on the **Forest** plan; on other plans the page shows an upgrade prompt.
 
-Click to choose a logo file and it uploads right away — there is no URL box and no Save button. Use PNG, JPG or WEBP, up to 5 MB, at least 200×50 px. Large images are scaled down to fit 584×158 px (never cropped). Your logo appears on PDF reports, shipment and tally share pages, and image exports (Excel exports carry no logo). Until you upload one, the default LumberLinq logo is used; **Use Default** switches back to it.
+Click to choose a logo file and it uploads right away — there is no URL box and no Save button. Use PNG, JPG or WEBP, up to 5 MB, at least 200×50 px. Large images are scaled down to fit 584×158 px (never cropped). Your logo appears on PDF reports, consignment and tally share pages, and image exports (Excel exports carry no logo). Until you upload one, the default LumberLinq logo is used; **Use Default** switches back to it.
 
 If your company moves to a plan without custom branding (a downgrade or a lapsed payment), the custom logo is removed and the default LumberLinq logo is used automatically.
 

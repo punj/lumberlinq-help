@@ -7,7 +7,7 @@ description: Managing your LumberLinq plan, payments, and limits.
 
 ## Accessing Subscription Settings
 
-Open **Main Menu → Company → Subscription**. This page shows your current plan name and status, billing period, limits (tallies, shipments, users, storage, AI Chat messages), payment history, and options to upgrade, downgrade, or cancel.
+Open **Main Menu → Company → Subscription**. This page shows your current plan name and status, billing period, limits (tallies, consignments, users, storage, AI Chat messages), payment history, and options to upgrade, downgrade, or cancel.
 
 ![Current subscription](/screenshots/reports/subscription-component-01-current-subscription.png)
 

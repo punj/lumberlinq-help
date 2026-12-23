@@ -52,7 +52,7 @@ Need an older Stock Unit at a remote site? Open the **Stock Units** list, tap th
 These show a **"Needs a connection"** page offline, and bring you back automatically when the connection returns:
 
 - **Inventory** (all of it, including My Tasks and Stock Statement) and the **Command Center**
-- **Consignments / Shipments**, **Reports**, **Export and Import**
+- **Consignments**, **Reports**, **Export and Import**
 - **Admin**, **CRM**, **Support Tickets**, **Notifications**, **Profile** and **Settings**
 - **Subscription and payment** screens, **sign-up and account setup**, email verification and invitations
 - Shared / public links

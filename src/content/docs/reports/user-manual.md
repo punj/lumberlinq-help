@@ -35,11 +35,11 @@ Export buttons only appear if you hold the **Report Export** permission — if y
 
 Go to **Reports > Business Partner**. This report is per-partner: search for a specific buyer, seller, shipper, or consignee by name using the autocomplete box, then pick a date range. **Generate** stays disabled until a partner is selected.
 
-The report opens with a profile card (partner name, avatar, party type tag, category, registration type, active/inactive status, country, email, phone, tax ID, website), then KPI cards for Total Shipments (split into as-Seller / as-Buyer), Total CBM, Total CFT, Total Pieces, Total Invoiced, and Total Payable. If the partner's shipments span more than one currency and an exchange rate is missing for any of them, the blended total shows a dash instead of a misleading number.
+The report opens with a profile card (partner name, avatar, party type tag, category, registration type, active/inactive status, country, email, phone, tax ID, website), then KPI cards for Total Consignments (split into as-Seller / as-Buyer), Total CBM, Total CFT, Total Pieces, Total Invoiced, and Total Payable. If the partner's consignments span more than one currency and an exchange rate is missing for any of them, the blended total shows a dash instead of a misleading number.
 
 Four tabs go deeper:
 - **Overview** — monthly volume chart, trade-role split, seller/buyer payment-status pie charts, and a full payment breakdown (received, partially paid, invoiced, not invoiced, overdue, outstanding) for both sides of the relationship.
-- **Transactions** — every shipment with this partner: date, role, trade type, port of loading/discharge, currency, invoice amount, CBM, CFT, pieces, payment status, BL number, and status.
+- **Transactions** — every consignment with this partner: date, role, trade type, port of loading/discharge, currency, invoice amount, CBM, CFT, pieces, payment status, BL number, and status.
 - **Products** — which products moved through this partner, with CBM/CFT/pieces/unit/shipment totals per product.
 - **Loading Sites** — the same breakdown by loading site.
 
@@ -49,9 +49,9 @@ Four tabs go deeper:
 
 Go to **Reports > Product**. Filter by date range and click **Generate**.
 
-KPI cards show Distinct Products, Stock Units, Total Shipments, Total CBM, Total CFT, and Total Pieces. Three tabs:
+KPI cards show Distinct Products, Stock Units, Total Consignments, Total CBM, Total CFT, and Total Pieces. Three tabs:
 - **Overview** — Top Products by CBM chart and a Monthly Product Trend line chart.
-- **Products** — a table per product (name, HS code, CBM, CFT, pieces, Stock Unit count, shipment count, average CBM per unit, top partners, top loading sites). If your account has the Inventory module enabled, a **Current Stock** column is also shown.
+- **Products** — a table per product (name, HS code, CBM, CFT, pieces, Stock Unit count, consignment count, average CBM per unit, top partners, top loading sites). If your account has the Inventory module enabled, a **Current Stock** column is also shown.
 - **Monthly Trend** — the same figures broken down by month and product.
 
 ![Product Report](/screenshots/reports/reports-02-product-report.png)
@@ -60,9 +60,9 @@ KPI cards show Distinct Products, Stock Units, Total Shipments, Total CBM, Total
 
 Go to **Reports > Location** (older links may still say "Loading Site"). Filter by date range and click **Generate**.
 
-KPI cards show Distinct Sites, Stock Units, Total Shipments, Total CBM, Total CFT, and Total Pieces. Three tabs:
+KPI cards show Distinct Sites, Stock Units, Total Consignments, Total CBM, Total CFT, and Total Pieces. Three tabs:
 - **Overview** — CBM by site chart, a capacity-utilization doughnut, and a monthly trend line chart.
-- **Sites** — a table per site (name, location, capacity, CBM, CFT, pieces, unit count, shipment count, utilization %, top products). If Inventory is enabled, a **Mill Throughput** column also appears.
+- **Sites** — a table per site (name, location, capacity, CBM, CFT, pieces, unit count, consignment count, utilization %, top products). If Inventory is enabled, a **Mill Throughput** column also appears.
 - **Monthly Trend** — the same figures broken down by month and site.
 
 ![Location Report](/screenshots/reports/reports-03-loading-site-report.png)
@@ -71,9 +71,9 @@ KPI cards show Distinct Sites, Stock Units, Total Shipments, Total CBM, Total CF
 
 Go to **Reports > Stock Unit** (older links may still say "Transport Unit"). Filter by date range and click **Generate**.
 
-KPI cards show Total Units, Linked to Consignment, In Stock (units sitting as available/in-process inventory — not counted as "unlinked" since they're healthy on-hand stock, not orphaned records), Unlinked, Total Shipments, Total CBM, and Total Pieces. Three tabs:
+KPI cards show Total Units, Linked to Consignment, In Stock (units sitting as available/in-process inventory — not counted as "unlinked" since they're healthy on-hand stock, not orphaned records), Unlinked, Total Consignments, Total CBM, and Total Pieces. Three tabs:
 - **Overview** — a status-breakdown doughnut, a transport-mode pie chart, a monthly trend chart, and a status summary table.
-- **Units** — every Stock Unit (transport ID, unit number, status, mode, product, site, linked shipment, CBM, pieces, utilization %, created date).
+- **Units** — every Stock Unit (transport ID, unit number, status, mode, product, site, linked consignment, CBM, pieces, utilization %, created date).
 - **Monthly Trend** — the same figures broken down by month.
 
 ![Stock Unit Report](/screenshots/reports/reports-04-transport-unit-report.png)
@@ -84,7 +84,7 @@ Go to **Reports > Tally**. Filter by date range and click **Generate**.
 
 KPI cards show Total Tallies, Round Tallies, Square Tallies, Total CBM, Total CFT, Total Pieces, and (when present) a Flexible Grid count for tallies created with the Square flexible-view grid style. Three tabs:
 - **Overview** — Round vs Square split, a monthly CBM trend line, a shrinkage scatter chart, plus average CBM and average pieces per tally.
-- **Tallies** — every tally (type, transport ID, unit number, product, site, linked shipment, CBM, pieces, destination CBM, shrinkage %, created date).
+- **Tallies** — every tally (type, transport ID, unit number, product, site, linked consignment, CBM, pieces, destination CBM, shrinkage %, created date).
 - **Monthly Trend** — the same figures broken down by month and tally type.
 
 ![Tally Report](/screenshots/reports/reports-05-tally-report.png)
@@ -108,7 +108,7 @@ Export is **Excel only** — there's no PDF button on this report.
 
 Labelled **Analytics** in the menu — go to **Reports > Analytics**. There's no date filter, just a **Refresh** button.
 
-This report is about your subscription usage, not shipment data: a plan card (plan name, status, valid-till date, days remaining), an alert strip for any feature getting close to its limit, a usage grid (tallies, shipments, users, storage, AI Chat, and more — each with a progress bar, or an "Unlimited"/"Off" badge where that applies), an AI Credits usage bar, and a Feature Access section showing which platform features are turned on or off for your account.
+This report is about your subscription usage, not consignment data: a plan card (plan name, status, valid-till date, days remaining), an alert strip for any feature getting close to its limit, a usage grid (tallies, consignments, users, storage, AI Chat, and more — each with a progress bar, or an "Unlimited"/"Off" badge where that applies), an AI Credits usage bar, and a Feature Access section showing which platform features are turned on or off for your account.
 
 There is no export option on this report.
 
@@ -126,12 +126,12 @@ There is no export option on this report.
 
 ## Consignment Report
 
-Go to **Reports > Consignment** (older links may still say "Shipment"). Filter by date range, trade type, and status, then click **Generate**.
+Go to **Reports > Consignment** (older links may still say "Consignment"). Filter by date range, trade type, and status, then click **Generate**.
 
-KPI cards show Total Shipments, Total CBM, Total CFT, Total Pieces, Total Invoiced, and Overdue (only shown when there's an overdue amount). Multi-currency totals are withheld with a dash the same way as the Business Partner Report when an exchange rate is missing. Three tabs:
+KPI cards show Total Consignments, Total CBM, Total CFT, Total Pieces, Total Invoiced, and Overdue (only shown when there's an overdue amount). Multi-currency totals are withheld with a dash the same way as the Business Partner Report when an exchange rate is missing. Three tabs:
 - **Overview** — monthly volume chart, trade-type breakdown, seller payment-status pie, top loading ports chart, and a financial-by-currency table.
 - **Transactions** — every consignment (date, trade type, shipper, consignee, port of loading → port of discharge, currency, invoice amount, sales payment status, CBM, pieces, BL number).
-- **Financial** — a monthly trend table (shipments, CBM, CFT, pieces, invoice amount, unit count).
+- **Financial** — a monthly trend table (consignments, CBM, CFT, pieces, invoice amount, unit count).
 
 ![Consignment Report overview](/screenshots/reports/reports-09-shipment-overview.png)
 
@@ -145,12 +145,12 @@ KPI cards show Total Shipments, Total CBM, Total CFT, Total Pieces, Total Invoic
 
 Go to **Reports > Financial**. Filter by date range and, optionally, a specific currency code, then click **Generate**.
 
-KPI cards show Total Shipments, Actual Received, Actual Paid, Receivable, Payable, and Overdue — again withheld with a dash for a blended multi-currency total if any rate is missing. Five tabs:
+KPI cards show Total Consignments, Actual Received, Actual Paid, Receivable, Payable, and Overdue — again withheld with a dash for a blended multi-currency total if any rate is missing. Five tabs:
 - **Overview** — a revenue/cost chart, a by-trade-type breakdown, a receivables breakdown, and a trade-type summary list.
-- **By Currency** — one row per currency: shipments, total invoiced, fully paid, partially paid, overdue, seller outstanding, buyer total/paid/pending, and net position.
+- **By Currency** — one row per currency: consignments, total invoiced, fully paid, partially paid, overdue, seller outstanding, buyer total/paid/pending, and net position.
 - **Partners** — Top Revenue Partners and Top Cost Partners tables.
 - **Trend** — a monthly invoiced-amount chart plus a matching table.
-- **Transactions** — every payment record, with Receivable/Payable quick filters and extra filters for amount range, payment status, and payment date. Shows date, type, shipment, partner, amount, currency, payment mode, reference number, and notes.
+- **Transactions** — every payment record, with Receivable/Payable quick filters and extra filters for amount range, payment status, and payment date. Shows date, type, consignment, partner, amount, currency, payment mode, reference number, and notes.
 
 ![Financial Report overview](/screenshots/reports/reports-13-financial-overview.png)
 

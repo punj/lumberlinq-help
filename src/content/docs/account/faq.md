@@ -65,6 +65,6 @@ No. Sessions are revoked immediately, and after 30 days your personal details (n
 
 You'll be warned first and given a choice: assign admin rights to another team member before deleting (recommended), or delete anyway and permanently shut down the company workspace — which immediately logs out every user and expires the subscription.
 
-**What happens to my tally sheets and shipments after I delete my account?**
+**What happens to my tally sheets and consignments after I delete my account?**
 
 They stay in the system exactly as they were — only the authorship label changes to "Deleted User". Nothing you created is removed.

@@ -9,7 +9,7 @@ description: Frequently asked questions about Role-Based Access Control in Lumbe
 
 Role-Based Access Control. It lets administrators control which modules and actions each user can access, beyond their broad USER/ADMIN role tier.
 
-**A user says they can't see the Consignments (Shipments) menu — what do I check?**
+**A user says they can't see the Consignments menu — what do I check?**
 
 With RBAC on, open their Access Rights (or check their assigned Role) and confirm the Consignments module is enabled, then save.
 

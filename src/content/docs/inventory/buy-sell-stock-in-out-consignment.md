@@ -136,7 +136,7 @@ The list fits the kind of consignment, so you never see a step that does not exi
 | Status | Meaning (sale / purchase) | What it does in LumberLinq |
 |---|---|---|
 | **Draft** | Being prepared | Nothing changes in stock. Can be saved with little filled in. |
-| **Confirmed**, **Planned** | Deal agreed / shipment arranged | Nothing changes in stock. |
+| **Confirmed**, **Planned** | Deal agreed / consignment arranged | Nothing changes in stock. |
 | **Stuffing** (export, and other non-import container trades) | You are loading the goods | Nothing changes in stock. Stock Units show under **In Consignment**. |
 | **Stuffed**, **Gate Out** (on an import, **Shipped**) | Loaded and sealed, left the gate (on an import: the supplier has loaded and shipped it) | Nothing changes in stock. Stock Units show under **In Transit**. |
 | **In Transit** | On the way to the buyer / on the way to you | Nothing changes in stock. On a **sale**, no new Stock Unit can be added from here on. |
