@@ -17,9 +17,21 @@ It lets an AI app (for example ChatGPT) **read** your LumberLinq data and answer
 
 You can see and cut every connection under **Account menu → AI connections**.
 
+## Who is allowed to connect?
+
+Owners and Admins can always connect. Any other team member needs the right **Connect AI apps**. A company admin ticks it under **Manage Users → Access Rights** for that person. Without it, the LumberLinq page shows a message and the **Allow** button stays grey.
+
 ## Will the AI see more than I can?
 
 No. It works **as you**. It sees only what your LumberLinq role lets you see. If you cannot open Prices, the AI cannot read prices either.
+
+The AI reads a kind of record only when you have the matching right:
+
+- **Consignments:** you need **View Consignments**.
+- **Payments:** you need **View Consignments** and **View Financial Health**.
+- **Team members** (names and roles only): you need **View Users**.
+
+If you lose a right, the AI loses it at once. You do not need to connect again.
 
 ## What is always hidden?
 
