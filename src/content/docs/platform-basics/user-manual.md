@@ -237,7 +237,7 @@ Then open **Quick Search** (the search icon at the top, or press `/`). Type a **
 | `buyer`, `customer`, `cust` | Business partner, as Buyer | the same |
 | `prod`, `product` | Product | Name, HS code, Formula, Species, Product code, Description |
 | `site`, `loc`, `location`, `yard`, `warehouse`, `loading site` | Loading site | Name, Country, City, Contact person, Phone |
-| `su`, `stockunit`, `stock unit` | Stock Unit | Buy or Sell, Product, Location, Transport ID |
+| `su`, `stockunit`, `stock unit` | Stock Unit | Stock In or Stock Out (type in or out), Product, Location, Transport ID |
 | `con`, `cons`, `consignment`, `shipment`, `ship` | Consignment | Exporter Ref, Consignee, Shipper |
 
 - Only the **first** word counts. You may put `new` in front, such as `new product`.
