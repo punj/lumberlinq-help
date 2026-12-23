@@ -12,14 +12,14 @@ description: Record the small leftover pieces from sawing as stock, roughly or p
 ## Add off-cuts
 
 1. Open **Inventory → Overview** and press **Off-cuts**.
-2. **Step 1: What are they?**
-   - **Roughly**: a total volume for a length range. It is measured exactly when you load a container.
-   - **Piece by piece**: exact lengths and pieces, like a tally sheet.
-   - Pick the **product** (sawn products only) and **where they are stored**. If they came from a finished mill job, pick it under **From mill job** (optional).
-3. **Step 2: Assign to operator** (optional): pick the person who will record the sizes after sawing, a machine and a note. The person gets a notification.
-   - **Nobody assigned**: you enter the sizes yourself in step 3, and the batches are created at once.
-   - **Someone assigned**: a task is created. The operator enters the sizes after sawing. A message tells you where the task waits, with an **Open task** button that takes you straight to it (Easy Find view). You can always find open tasks on Inventory → Overview, in the **Off-cuts tasks** card.
-4. **Step 3: Sizes and volume**: one row per size and length range.
+2. Everything is on **one screen**:
+   - **From a mill job:** pick the finished job they came from, or "Not from one job". (Opened from a job row with **Record off-cuts**, the job is already chosen.)
+   - **Product** (sawn products only) and **where they are stored**.
+   - **Roughly**: a total volume for a length range. It is measured exactly when you load a container. **Piece by piece**: exact lengths and pieces, like a tally sheet.
+   - **Sizes and volume:** one row per size and length range. A line under them shows how many batches it makes and about how much volume.
+   - **Ask someone to record the sizes instead** (switch): pick the person who will record the sizes after sawing. A task is created and they get a notification. A message tells you where the task waits, with an **Open task** button (Easy Find view).
+   - **More options** folds away the note, nickname and machine.
+3. Press **Save off-cuts**. With nobody asked, the batches are created at once.
 
 ### The size grid
 
@@ -85,6 +85,13 @@ Tap **How this is counted** in the question to see the numbers: what one piece m
 ### Tap any code
 
 Batch, mill job, Stock Unit, consignment and off-cuts task codes are taps. One tap opens a quick view in place (a small box on a computer, a sheet on a phone) with a button to open the full screen. The quick view of a Stock Unit or a mill job also lists what is inside, per size (for a round tally: logs per girth class), and a consignment lists its Stock Units with a search. A finished off-cuts task shows the batches it made.
+
+## New in the Off-cuts screens
+
+- **Off-cuts card on Inventory > Overview:** what waits to be recorded, the off-cut stock and the batches with no mill job are in one card. Tap the stock line to see the off-cut batches in Stock Lots.
+- **Mill Jobs:** an **Add off-cuts** button sits next to **New Mill Job**. A finished job also has **Record off-cuts**; the product and place come from the job.
+- **From and To:** in Roughly mode, To must be bigger than From, and a volume needs a From length. The box turns red and Save waits until it is fixed.
+- **Size groups:** a group can be used for **Stock sizes**, **Off-cuts** or both. For Off-cuts each size has a length range. On the Off-cuts grid, **Pick sizes** adds a group's sizes as rows, in Grid and in Operator view.
 
 ## Common problems
 

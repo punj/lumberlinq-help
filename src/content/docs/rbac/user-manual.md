@@ -95,6 +95,12 @@ Every user currently assigned to this role is updated immediately — no need to
 2. Click the trash (delete) icon on the role's row.
 3. If the role still has users assigned, deletion is blocked — first reassign or clear those users from **Main Menu → User → Manage User**, then try again.
 
+## Letting a Member Connect an AI App
+
+The right **Connect AI apps** (General) controls who may connect ChatGPT or Claude to your company. Admins always can. For any other member, open **Manage Users**, click the member, open **Access Rights**, switch on **Connect AI apps** and press **Save Changes**. You can also add it to an Access Role. It only lets the person connect: the AI app still reads only what that person's other rights allow. Switch it off to stop that person's AI app on its next question.
+
+**Tip:** the Access Rights panel has a search box at the top. Type a word such as "AI" or "price" to show only the matching permissions.
+
 ## Disabling RBAC
 
 Disabling RBAC immediately gives all users broad access based on their role tier. Previously configured permissions and Access Roles are preserved in the database, not deleted — re-enabling RBAC restores everything exactly as it was.

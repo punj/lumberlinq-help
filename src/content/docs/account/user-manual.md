@@ -99,6 +99,17 @@ Go to your User Profile (avatar → Profile) → Security tab → Change Passwor
 
 **Turnstile CAPTCHA is not loading** — make sure JavaScript is enabled and Cloudflare isn't being blocked by a firewall or ad blocker.
 
+## Tapping a Notification
+
+Tap a notification in the bell, on the **All notifications** page, or on your phone or computer, and LumberLinq opens what it is about: the consignment, Stock Unit, mill job, business partner, product, site, user list or subscription page.
+
+- If it belongs to your other company, you are asked to switch first.
+- If the record was deleted, the list opens and a short message tells you what was deleted.
+- If your role does not allow it, you are told so.
+- A few notices have nothing to open (for example an invitation, which has its own **Accept** and **Decline** buttons).
+
+On phones, opening a screen from a tapped notification needs the latest app version. If you have the Android app, Chrome on your Android phone does not send you the same notification a second time.
+
 ## Notification Preferences
 
 Choose which notification categories can buzz your phone or browser. Turning a category off doesn't hide it from your notification bell — you'll still see it there either way, and turning it off doesn't stop critical security alerts (like a password change) or email either.
@@ -106,7 +117,8 @@ Choose which notification categories can buzz your phone or browser. Turning a c
 1. Click your avatar in the top-right header, then click **Edit Profile**.
 2. Scroll down to the **Notification Preferences** panel.
 3. Use the **Marketing notifications** toggle at the top to opt in or out of updates about new features and offers.
-4. Below that, toggle any of the following categories on or off individually:
+4. **Notify me about my own actions** is on by default. Turn it off to hear only about what others do: your own actions then make no bell entry and no phone or browser alert. Security alerts, payment notices and finished background work (such as AI Import) still reach you.
+5. Below that, toggle any of the following categories on or off individually:
 
 | Category | Covers |
 |---|---|

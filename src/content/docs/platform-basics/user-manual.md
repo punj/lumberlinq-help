@@ -223,3 +223,38 @@ Open any ticket to see the full conversation and reply with more information. Ti
 ## Plan Limits — What Can Get Restricted
 
 Depending on your subscription package, limits may apply to: storage quota, number of users, AI credits (for AI Import), tally sheets, consignments, Stock Units, product catalog entries, Business Partner records, priority support, and Analytics/App Usage report access. If you can't create a new record, upload a file, or invite a user, check your current plan limits on the Subscription page before assuming it's a technical error.
+
+## Create a Record from Quick Search
+
+First turn it on: in your account settings, switch on **Create from Quick Search**. If the switch is not there, the feature is not yet open to you.
+
+Then open **Quick Search** (the search icon at the top, or press `/`). Type a **shortcut word** first, then a space. A small form appears under the search box and fills in as you type, for example `bp Ganesh Timbers,9876543210,supplier,Surat`.
+
+| Start with | It creates | The boxes, in order |
+|---|---|---|
+| `bp`, `partner`, `party`, `business partner` | Business partner | Name, Phone, Party type, City, E-mail |
+| `sup`, `supplier`, `vendor` | Business partner, as Supplier | the same |
+| `buyer`, `customer`, `cust` | Business partner, as Buyer | the same |
+| `prod`, `product` | Product | Name, HS code, Formula, Species, Product code, Description |
+| `site`, `loc`, `location`, `yard`, `warehouse`, `loading site` | Loading site | Name, Country, City, Contact person, Phone |
+| `su`, `stockunit`, `stock unit` | Stock Unit | Buy or Sell, Product, Location, Transport ID |
+| `con`, `cons`, `consignment`, `shipment`, `ship` | Consignment | Exporter Ref, Consignee, Shipper |
+
+- Only the **first** word counts. You may put `new` in front, such as `new product`.
+- Move to the next box with a **comma**, **two spaces**, **Tab** on a computer, or **Next box** on a phone. You can also tap any box.
+- For boxes with a fixed list, type a few letters and tap the chip.
+- A value that is not right is underlined, with the reason shown.
+- Press **Open the form**: the normal form opens already filled. Check every box, then press **Save**. Nothing is saved before that.
+
+You can also paste a whole WhatsApp message or e-mail signature, without a shortcut word, to start a new business partner.
+
+You only see the choices your access rights allow.
+
+## Paste a Message or Scan a Visiting Card
+
+The new business partner form has **Have their details already?** at the top. When Quick Search is empty, **New partner from a message or card** opens the same form.
+
+- **Paste:** put the message or signature in the box and press **Fill the form**.
+- **Scan:** press **Scan a visiting card** and take a photo or choose one. This needs internet and AI features in your plan, and uses 1 AI credit. The photo is not saved.
+
+Only empty boxes are filled, so what you typed stays. Reading is not perfect: check the name, number and address before saving.

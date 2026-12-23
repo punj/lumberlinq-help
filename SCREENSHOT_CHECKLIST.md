@@ -209,6 +209,7 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 - Products and Locations lists: new "Show inactive" checkbox under the chips (https://app.lumberlinq.com/products and https://app.lumberlinq.com/site-locations); capacity bar now shows stock now at the site. Not re-taken yet.
 
 | 2026-10-31 | Inventory / how stock moves — the **Receive into Inventory** box with the tick box "Keep this Stock Unit as its own batch" (only with the Send specific stock units setting on) · new image, e.g. public/screenshots/inventory/inventory-receive-own-batch.png · https://app.lumberlinq.com/new-tallysheet (open a Stock In Stock Unit, ⋮ menu, Receive into Inventory; do not confirm) |
+| 2026-12-23 | Account - Notification Preferences (new switch "Notify me about my own actions") | `/screenshots/account/account__notification-preferences__01.png` | https://app.lumberlinq.com/profile - **Notification Preferences** panel with the new switch at the top of the category list. Light. Not live until tms-ng and tms-sb of this release are deployed. |
 
 
 ## Added 2026-11-04 (shorter sign-up, switch off by default)
@@ -278,3 +279,13 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 2026-12-21 · tally-sheets/user-manual.md "Photos tab: loading and unloading" · public/screenshots/tally-sheets/photos-stages.png · https://app.lumberlinq.com/stock-units/view?transportId=<unit> (Photos tab, Loading time and Unloading sections; not taken yet)
 
 2026-12-22 · ai-connections/faq.md "How do I connect?" · public/screenshots/ai-connections/connect-page.png · https://app.lumberlinq.com/ai-connections (consent page of a new connection; not taken yet)
+
+| 2026-12-23 | platform-basics/user-manual: Quick Search create card and "Have their details already?" box | https://app.lumberlinq.com/business-partners/new | to take after deploy |
+
+## 2026-12-23: new shared list header (re-take after deploy)
+- [ ] https://app.lumberlinq.com/business-partners
+- [ ] https://app.lumberlinq.com/products
+- [ ] https://app.lumberlinq.com/site-locations
+- [ ] https://app.lumberlinq.com/consignments/list
+- [ ] https://app.lumberlinq.com/new-tallysheet/list
+- [ ] https://app.lumberlinq.com/manage/user
