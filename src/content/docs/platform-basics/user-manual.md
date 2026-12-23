@@ -51,7 +51,7 @@ The default mode when you open the dialog. It reads what you typed and decides f
 
 Finds a record by name or reference number across six areas at once: Stock Units, Consignments, Business Partners, Products, Locations, and Users. Results appear grouped under each area as you type; click a result (or use the arrow keys and Enter) to jump straight to that record. Type at least 2 characters to search — short reference codes (like a 3-letter product code) match from 2 characters, longer names need 4+. Only areas you have permission to view show up in results. Each area shows up to 8 matches at a time; add another word or the full reference number to narrow it down if you don't see what you want. Unified Search remembers your last 5 searches (shown as pills when you open it with nothing typed) — click a pill to repeat it, or its × to remove it. Click the **?** icon inside the search box for a quick reminder of what each area covers. Records mode is a separate permission from Stock mode — by default only Admins have it, but it can be granted to any custom role from Manage Roles.
 
-Records mode also matches sidebar menu pages by name — type a screen's name (like "Reports" or "Manage Roles") and a **Pages** group shows up alongside any record matches, so you can jump straight to a screen without hunting through the sidebar. Only pages you have access to ever show up here. Below the results, an **Ask Linc** card opens the AI Help chat with what you typed already filled in — handy when what you're looking for isn't a record or a page, but a question about how something works.
+Records mode also matches sidebar menu pages by name — type a screen's name (like "Reports" or "Manage Roles") and a **Pages** group shows up alongside any record matches, so you can jump straight to a screen without hunting through the sidebar. Only pages you have access to ever show up here. If what you type reads like a question, an **Ask Linc** row answers it in the search panel (see **Ask Linc in Quick Search** below); otherwise an **Ask Linc** card below the results opens Linc with your text filled in.
 
 ### Stock
 
@@ -232,13 +232,16 @@ Then open **Quick Search** (the search icon at the top, or press `/`). Type a **
 
 | Start with | It creates | The boxes, in order |
 |---|---|---|
-| `bp`, `partner`, `party`, `business partner` | Business partner | Name, Phone, Party type, City, E-mail |
+| `bp`, `partner`, `party`, `business partner` | Business partner | Name, Phone, Party type, City, E-mail, Website |
 | `sup`, `supplier`, `vendor` | Business partner, as Supplier | the same |
 | `buyer`, `customer`, `cust` | Business partner, as Buyer | the same |
 | `prod`, `product` | Product | Name, HS code, Formula, Species, Product code, Description |
 | `site`, `loc`, `location`, `yard`, `warehouse`, `loading site` | Loading site | Name, Country, City, Contact person, Phone |
 | `su`, `stockunit`, `stock unit` | Stock Unit | Stock In or Stock Out (type in or out), Product, Location, Transport ID |
 | `con`, `cons`, `consignment`, `shipment`, `ship` | Consignment | Exporter Ref, Consignee, Shipper |
+| `mj`, `mill job` | Mill job | Input batch, Going in (CBM), Mill, Operator, Machine |
+| `oc`, `offcut`, `off-cuts` | Off-cuts | Product (sawn), Stored at, Mill job (or "Not from one job"), Volume (CBM), Length from, Length to (feet), or ask an operator |
+| `price` | A price look-up (nothing is created) | Partner (empty = standard list), Girth (cm), Length (cm), Quality |
 
 - Only the **first** word counts. You may put `new` in front, such as `new product`.
 - Move to the next box with a **comma**, **two spaces**, **Tab** on a computer, or **Next box** on a phone. You can also tap any box.
@@ -249,6 +252,19 @@ Then open **Quick Search** (the search icon at the top, or press `/`). Type a **
 You can also paste a whole WhatsApp message or e-mail signature, without a shortcut word, to start a new business partner.
 
 You only see the choices your access rights allow.
+
+- **Mill job** (`mj`) needs the right to process stock and the mill module; floor mill operators do not have it. **Press Open the form**: the New Mill Job form opens filled. The job is created only when you save it there.
+- **Off-cuts** (`oc`) needs the Off-cuts add-on and the rights to receive stock and see the Inventory Overview. Give a volume with a Length from, or choose an operator to record the sizes. The Add off-cuts form opens filled.
+- **Price** (`price`) needs the price module and the right to view prices. The rate shows as you type, with **Selling** and **Buying**. It is for round logs; **Open price lists** takes you to the lists.
+- Tap the **?** in Quick Search (Records) to see every shortcut word, its boxes and an example.
+
+## Ask Linc in Quick Search
+
+If Linc is switched on for your company, type a question in Quick Search, such as `how many stock units in total`. An **Ask Linc** row appears: press **Enter** or tap it. The answer shows in the search panel. Nothing is sent while you type, and each question counts towards your daily Linc limit.
+
+- It answers one question at a time. **Continue in Linc** opens the same conversation in the Linc window, where you can ask more.
+- Tap a record code in an answer to look it up.
+- The first time, open Linc once and accept its notice.
 
 ## Paste a Message or Scan a Visiting Card
 

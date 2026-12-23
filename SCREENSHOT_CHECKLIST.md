@@ -289,3 +289,4 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 - [ ] https://app.lumberlinq.com/consignments/list
 - [ ] https://app.lumberlinq.com/new-tallysheet/list
 - [ ] https://app.lumberlinq.com/manage/user
+- 2026-12-24: platform-basics user manual, Quick Search shortcuts mj/oc/price and Ask Linc: screenshots to take after the release (https://app.lumberlinq.com, Quick Search).
