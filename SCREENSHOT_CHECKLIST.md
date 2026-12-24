@@ -290,3 +290,9 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 - [ ] https://app.lumberlinq.com/new-tallysheet/list
 - [ ] https://app.lumberlinq.com/manage/user
 - 2026-12-24: platform-basics user manual, Quick Search shortcuts mj/oc/price and Ask Linc: screenshots to take after the release (https://app.lumberlinq.com, Quick Search).
+
+## 2026-12-24: step strip and Stock Unit picker (take after deploy)
+
+| Date | What | Live URL |
+|---|---|---|
+| 2026-12-24 | platform-basics/user-manual: step strip on a Stock Unit, consignment, mill job; grouped Stock Unit picker; consignment quick create | https://app.lumberlinq.com/consignments |

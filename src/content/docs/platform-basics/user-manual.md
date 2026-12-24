@@ -304,3 +304,21 @@ The new business partner form has **Have their details already?** at the top. Wh
 - **Scan:** press **Scan a visiting card** and take a photo or choose one. This needs internet and AI features in your plan, and uses 1 AI credit. The photo is not saved.
 
 Only empty boxes are filled, so what you typed stays. Reading is not perfect: check the name, number and address before saving.
+
+## Step strip: what comes next on a record
+
+A saved Stock Unit, consignment, mill job and off-cuts task show a row of numbered steps. Done steps have a green tick, the next step is marked, and one "Next:" line has a button. "Hide done" hides finished steps. Only steps your company's modules and your rights allow are shown. A lock means someone else does that step; on a Stock Unit, "Tell my team" sends the company admins a notification.
+
+- **Stock Unit (Stock In):** Loading tally, Photos (optional), Receive into inventory (or Lock the tally), Reconciliation, Lock reconciliation. Then: Mill job, Consignment, Stock out. Anytime: Price, Labels. "Reconciliation" is the step earlier called Unloading count and Reconcile.
+- **Stock Unit (Stock Out):** Loading tally, Photos, Lock the tally, Consignment. Then: Share report.
+- **Consignment:** Details, Stock Units, Prices, Documents, Payment. Then: Share.
+- **Mill job (inside its pop-up):** Logs going in, Accept (only when the job must be accepted), Start, Output, Complete. A paused or cancelled job says so. After completion: Off-cuts, Stock out, Consignment. Anytime: Labels.
+- **Off-cuts task:** Record off-cuts, Finish task. Then: Stock out, Consignment.
+
+## Choosing Stock Units on a consignment
+
+The search box groups the matches: **Recently saved** (saved by you in the last 24 hours), **All others**, and **Cannot be added** with the reason (already in a consignment, mill output, a stock move, or the other direction: an Export or Domestic Sale takes Stock Out units, an Import or Domestic Purchase takes Stock In units). Tap a group title to fold it. "Open the unit" shows a blocked unit. Dashes, spaces and "/" may be left out when searching by number.
+
+## When the server does not answer
+
+"We're updating LumberLinq" means a planned update is running. "Can't reach LumberLinq right now" means the server cannot be reached; the screen keeps trying by itself.
