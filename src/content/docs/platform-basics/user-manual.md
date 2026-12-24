@@ -266,6 +266,23 @@ If Linc is switched on for your company, type a question in Quick Search, such a
 - Tap a record code in an answer to look it up.
 - The first time, open Linc once and accept its notice.
 
+## Ask Linc for a file or photos
+
+You do not have to open the consignment or the Stock Unit to find a file. Ask Linc, for example:
+
+- `Open the BL of` followed by the BL number or consignment number
+- `Invoice of CN-2026-0066`
+- `Photos of` followed by a Stock Unit ID or Transport ID
+- `Photos of last 2 stock outs` (also shows the total volume)
+
+The files appear in the answer with **View**, **Download** and **Share**. Photos open one by one with arrows. If more than one record matches, Linc asks which one. You see only the files your role allows.
+
+## Charts and payments in Linc answers
+
+- Where figures can be compared, switch the view between bars, columns, donut and table. Your choice is remembered.
+- Tap a volume to change it between CBM and CFT.
+- Ask `which payments are overdue` or `expected payments party wise` to see what is still to be received, grouped by business partner. Changing the currency is offered only when an exchange rate was saved.
+
 ## Paste a Message or Scan a Visiting Card
 
 The new business partner form has **Have their details already?** at the top. When Quick Search is empty, **New partner from a message or card** opens the same form.
