@@ -283,6 +283,19 @@ The files appear in the answer with **View**, **Download** and **Share**. Photos
 - Tap a volume to change it between CBM and CFT.
 - Ask `which payments are overdue` or `expected payments party wise` to see what is still to be received, grouped by business partner. Changing the currency is offered only when an exchange rate was saved.
 
+## Quick Search: work on a record without leaving the screen
+
+Press **Ctrl + K** or tap the search box.
+
+1. Type part of a name or number. It also works at the end of a sentence, for example `Status of MJ-` or `Photos of SU-`.
+2. Tap a result (or press Enter). It becomes a **tag** in the box.
+3. Press a button under it: **Status**, **Photos**, **BL**, **Payment**, **Payment due**, **Consignments**, **Stock out**, **Share**, **New mill job**. You only see what your role allows.
+4. The work opens in a side panel (a bottom sheet on a phone). Nothing is saved until you confirm.
+
+A wrong letter is fine: the list asks "Did you mean these?". With an empty box you see your recent records and today's work. The **?** button lists what you can do, with a **Try** button.
+
+**Share:** you see the links you already have before making a new one. Only share links are sent, never an app address.
+
 ## Paste a Message or Scan a Visiting Card
 
 The new business partner form has **Have their details already?** at the top. When Quick Search is empty, **New partner from a message or card** opens the same form.
