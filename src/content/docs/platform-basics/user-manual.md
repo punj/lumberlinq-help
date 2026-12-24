@@ -307,11 +307,11 @@ Only empty boxes are filled, so what you typed stays. Reading is not perfect: ch
 
 ## Step strip: what comes next on a record
 
-A saved Stock Unit, consignment, mill job and off-cuts task show a row of numbered steps. Done steps have a green tick, the next step is marked, and one "Next:" line has a button. "Hide done" hides finished steps. Only steps your company's modules and your rights allow are shown. A lock means someone else does that step; on a Stock Unit, "Tell my team" sends the company admins a notification.
+A saved Stock Unit, consignment, mill job and off-cuts task show a row of numbered steps. Done steps have a green tick, the next step is marked, and one "Next:" line has a button. "Hide done" hides finished steps. Only steps your company's modules and your rights allow are shown. A lock means someone else does that step; "Tell my team" sends the company admins a notification naming the record and the waiting step.
 
 - **Stock Unit (Stock In):** Loading tally, Photos (optional), Receive into inventory (or Lock the tally), Reconciliation, Lock reconciliation. Then: Mill job, Consignment, Stock out. Anytime: Price, Labels. "Reconciliation" is the step earlier called Unloading count and Reconcile.
 - **Stock Unit (Stock Out):** Loading tally, Photos, Lock the tally, Consignment. Then: Share report.
-- **Consignment:** Details, Stock Units, Prices, Documents, Payment. Then: Share.
+- **Consignment:** Details, Stock Units, Prices, Documents, Payment. Then: Share. Anytime: Photos and Labels (each lists the consignment's Stock Units; tap one to open its Photos or Labels tab).
 - **Mill job (inside its pop-up):** Logs going in, Accept (only when the job must be accepted), Start, Output, Complete. A paused or cancelled job says so. After completion: Off-cuts, Stock out, Consignment. Anytime: Labels.
 - **Off-cuts task:** Record off-cuts, Finish task. Then: Stock out, Consignment.
 
