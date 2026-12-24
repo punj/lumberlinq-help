@@ -322,3 +322,7 @@ The search box groups the matches: **Recently saved** (saved by you in the last 
 ## When the server does not answer
 
 "We're updating LumberLinq" means a planned update is running. "Can't reach LumberLinq right now" means the server cannot be reached; the screen keeps trying by itself.
+
+## "Saved" card after a new partner, product or loading site
+
+After you create a new business partner, product or loading site, a "Saved" card shows with one "Next" button: New consignment (after a partner) or New Stock Unit (after a product or site). "Done" closes it and shows the list. On a product or site, "Add another" keeps the empty form open. The "Next" button shows only if you have the right to make that record. Editing an existing record shows no card.
