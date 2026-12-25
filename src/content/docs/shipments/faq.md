@@ -21,6 +21,8 @@ The supported types are Export, Import, Domestic Sale, Domestic Purchase, and Tr
 
 Yes. Use the global search or the BL number column filter on the Consignments list.
 
+Where **smart search** is switched on for your account, the search box on the Consignments list also understands everyday words in any order, such as `not paid`, `teak march` or `from ganesh`, and the BL, From and To boxes work together with it.
+
 ## What actions are available from the consignment list?
 
 The list provides view, share, download/export, edit, payment quick panel, and delete actions.

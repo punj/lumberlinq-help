@@ -210,7 +210,7 @@ The Tally Sheet list is responsive and adapts to a narrow viewport.
 The toolbar includes Import and AI Import actions.
 
 - **Import** supports file-based tally import with configure, upload/map, and preview steps.
-- **AI Import** reads handwritten tally sheets from photos or a PDF and fills the grid. It is currently available on Round sheets. The credit cost is calculated dynamically from how much each photo or PDF page actually needs to process, not a flat fee — the same formula used for Linc AI Help/Assistant; a PDF is charged per page.
+- **AI Import** reads handwritten tally sheets from photos or a PDF and fills the grid. It is available on Round and Square sheets; add files with **Choose file** or take a photo with **Camera**. The credit cost is calculated dynamically from how much each photo or PDF page actually needs to process, not a flat fee — the same formula used for Linc AI Help/Assistant; a PDF is charged per page.
 
 ### The AI Import dialog
 
@@ -265,3 +265,20 @@ filled by AI Import.
 **Changed by someone else.** If you edit a row that someone else changed after you last loaded it (for example you were offline), LumberLinq does not silently overwrite it. You see **Changed by someone else** with **Keep mine** or **Show their change**. Rows you changed yourself on another device never clash.
 
 **Clashing rows (rows added at the same place).** When two people add rows after the same row, both sets of rows are kept together, **yours after theirs**, and an amber **Clashing rows** bar shows for both of you: "N rows need a check", arrows to jump between them, a filter to show only the clashing rows, and an amber mark on each row (who, when, what was done). **Change** offers four choices: keep both — mine after theirs (the default), keep both — mine first, keep theirs and drop mine (when the same logs were measured twice), or — admins only — keep mine and delete theirs (the other person is told). **Mark as checked** clears the marks for everyone.
+
+## Search Stock Units with words in any order
+
+In the Stock Units list, type words in any order, for example `teak round reconciled photos`. Every word must match. A chip under the box shows how each word was read; tap it to remove that word. No AI is used and no credits.
+
+| Means | Words you may type |
+|---|---|
+| Stock Out | stock out, sold, sell, sales, dispatched, sent |
+| Stock In | stock in, received, bought, purchased |
+| Round / Square | round, log, gol / square, sawn, chaukor |
+| Reconciled | reconciled, checked, verified (or "not reconciled") |
+| Locked | locked, final, closed (or "not locked") |
+| Has photos / documents | photos, pics / documents (or "no photos", "no documents") |
+| In a consignment | consignment, shipment, shipped, BL (or "no consignment") |
+| Month | january ... december (any year) |
+
+Any other word is looked for in the product, wood, supplier, buyer, site, port, country, driver, route, Transport ID and Stock Unit ID.

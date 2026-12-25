@@ -60,6 +60,8 @@ Use the global search box to find consignments by BL number, partner, buyer orde
 
 The list also includes column filters for BL number, shipper, consignee, and status. Use these when the global search returns too many results.
 
+**Smart search (where it is switched on for your account).** Type in the search box on the Consignments list in everyday words, in any order: `not paid`, `ganesh teak arrived`, `from ganesh`, `over 20 cbm`, `last month`, `march`, or a code in full or short (`GT-5521`, `gt 5521`, `MJ 41`). Each thing it understood shows as a chip you can remove, a spelling it corrected has an orange ring, and a row found by a linked code shows **Found by**. If nothing matches it says which chip to remove, or you can ask Linc. The small **BL**, **From** and **To** boxes under the column headings and the status filter work together with it. BL, container and seal numbers are searched only by people who may see them. If you see no chips, smart search is not switched on for you and the box searches as before.
+
 ![Search and filter](/screenshots/shipments/shipments-02-search-filter.png)
 
 ![Column filter](/screenshots/shipments/shipments-03-column-filter.png)

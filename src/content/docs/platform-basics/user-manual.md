@@ -51,7 +51,7 @@ The default mode when you open the dialog. It reads what you typed and decides f
 
 Finds a record by name or reference number across six areas at once: Stock Units, Consignments, Business Partners, Products, Locations, and Users. Results appear grouped under each area as you type; click a result (or use the arrow keys and Enter) to jump straight to that record. Type at least 2 characters to search — short reference codes (like a 3-letter product code) match from 2 characters, longer names need 4+. Only areas you have permission to view show up in results. Each area shows up to 8 matches at a time; add another word or the full reference number to narrow it down if you don't see what you want. Unified Search remembers your last 5 searches (shown as pills when you open it with nothing typed) — click a pill to repeat it, or its × to remove it. Click the **?** icon inside the search box for a quick reminder of what each area covers. Records mode is a separate permission from Stock mode — by default only Admins have it, but it can be granted to any custom role from Manage Roles.
 
-Records mode also matches sidebar menu pages by name — type a screen's name (like "Reports" or "Manage Roles") and a **Pages** group shows up alongside any record matches, so you can jump straight to a screen without hunting through the sidebar. Only pages you have access to ever show up here. If what you type reads like a question, an **Ask Linc** row answers it in the search panel (see **Ask Linc in Quick Search** below); otherwise an **Ask Linc** card below the results opens Linc with your text filled in.
+Records mode also matches sidebar menu pages by name — type a screen's name (like "Reports" or "Manage Roles") and an **Open** list shows up above any record matches, so you can jump straight to a screen without hunting through the sidebar. Only pages you have access to ever show up here. If what you type reads like a question, an **Ask Linc** row answers it in the search panel (see **Ask Linc in Quick Search** below); otherwise an **Ask Linc** card below the results opens Linc with your text filled in.
 
 ### Stock
 
@@ -223,6 +223,16 @@ Open any ticket to see the full conversation and reply with more information. Ti
 ## Plan Limits — What Can Get Restricted
 
 Depending on your subscription package, limits may apply to: storage quota, number of users, AI credits (for AI Import), tally sheets, consignments, Stock Units, product catalog entries, Business Partner records, priority support, and Analytics/App Usage report access. If you can't create a new record, upload a file, or invite a user, check your current plan limits on the Subscription page before assuming it's a technical error.
+
+## Create, Open or Delete from Quick Search
+
+Type a word first:
+
+- **new** (for example `new su`): what you may create. **Enter** takes the first one.
+- **open** (for example `open inv`): the screens in your menu.
+- **delete** and a name or number (for example `delete TR-12`): the records you may delete. Tap one, then press **Delete** to confirm. It cannot be undone. If the record cannot be deleted, you are told why.
+
+You only see actions your rights allow. Typing just a name, such as `consignment`, shows both New and Open.
 
 ## Create a Record from Quick Search
 

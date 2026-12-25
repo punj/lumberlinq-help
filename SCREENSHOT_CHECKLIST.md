@@ -296,3 +296,9 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 | Date | What | Live URL |
 |---|---|---|
 | 2026-12-24 | platform-basics/user-manual: step strip on a Stock Unit, consignment, mill job; grouped Stock Unit picker; consignment quick create | https://app.lumberlinq.com/consignments |
+
+- [ ] Quick Search actions (new su / open / delete card), 25 Dec: https://app.lumberlinq.com/dashboard
+- [ ] AI Import upload bar with Choose file and Camera, 25 Dec: https://app.lumberlinq.com/stock-units/list
+- [ ] Stock Units smart words with chips, 25 Dec: https://app.lumberlinq.com/new-tallysheet/transport-unit/view
+- [ ] Consignments smart search (chips under the search box), 25 Dec: https://app.lumberlinq.com/consignments/list
+- [ ] Mill Jobs and Off-cuts smart search, 25 Dec: https://app.lumberlinq.com/inventory/mill-jobs
