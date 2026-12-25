@@ -110,12 +110,30 @@ Tap a notification in the bell, on the **All notifications** page, or on your ph
 
 On phones, opening a screen from a tapped notification needs the latest app version. If you have the Android app, Chrome on your Android phone does not send you the same notification a second time.
 
+## Your Account Page
+
+Click your avatar in the top-right header, then **Edit Profile**. Your settings are grouped in sections:
+
+| Section | What is in it |
+|---|---|
+| About you | Name, date of birth, gender and address |
+| Sign-in and security | E-mail, mobile number, password, and where you are signed in |
+| Language and time | Your language and time zone |
+| Notifications | Which alerts reach your phone or browser |
+| Features | Stock Unit and Consignment form layouts, how details open, Create from Quick Search, offline use (phone app) |
+| Privacy | Usage and screen recording choices |
+| Delete account | Permanently delete your account |
+
+- **Find a setting:** type a word in the box at the top. **New** shows new settings, **Switched off** shows the switches that are off.
+- On a computer the list of sections is on the left; on a phone it is a row you can swipe under the search box.
+- Switches save as soon as you press them. After you change your details, a bar appears at the bottom: press **Update** to save, or **Undo** to go back.
+
 ## Notification Preferences
 
 Choose which notification categories can buzz your phone or browser. Turning a category off doesn't hide it from your notification bell — you'll still see it there either way, and turning it off doesn't stop critical security alerts (like a password change) or email either.
 
 1. Click your avatar in the top-right header, then click **Edit Profile**.
-2. Scroll down to the **Notification Preferences** panel.
+2. Open the **Notifications** section.
 3. Use the **Marketing notifications** toggle at the top to opt in or out of updates about new features and offers.
 4. **Notify me about my own actions** is on by default. Turn it off to hear only about what others do: your own actions then make no bell entry and no phone or browser alert. Security alerts, payment notices and finished background work (such as AI Import) still reach you.
 5. Below that, toggle any of the following categories on or off individually:
@@ -141,7 +159,7 @@ Each toggle saves automatically — there's no separate save button.
 You can permanently delete your own LumberLinq account from the **Danger Zone** panel on your profile page.
 
 1. Click your avatar in the top-right header, then click **Edit Profile**.
-2. Scroll down to the **Danger Zone** panel (below Notification Preferences).
+2. Open the **Delete account** section.
 3. Click **Delete My Account**.
 
 ![Danger Zone panel](/screenshots/account/account__danger-zone__01.png)
