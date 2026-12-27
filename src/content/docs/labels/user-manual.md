@@ -117,6 +117,14 @@ If a label was already added to a Stock Out before, the row turns amber and says
 
 Scan to load needs a connection.
 
+## Scan a label to see the piece
+
+Scan a label and a card shows the piece at once: size, volume, pieces, quality, origin, where it is, which Stock Unit and consignment it belongs to, and who labelled it. You can turn the log or board with your finger or mouse.
+
+- It is **view only**. A Stock Unit or consignment opens from the card only if your role already allows you to open it.
+- Operators and **Supervisors** with the scan permission can use it.
+- It is being switched on step by step: if you only see the scan result without the card, it is not on for your company yet.
+
 ## Label sheets
 
 In the label designer switch on **Print on ready-made label sheets**. Choose the paper (A4, A5, A3, Letter, Legal, Tabloid or your own size), portrait or landscape, and a layout. **Fine-tune** holds margins, gaps and a printer shift. Print the **test page** (a ruler and numbered boxes) once to fix any shift. When printing, tap the first free label on the picture of the sheet to start there, so a half-used sheet is not wasted.

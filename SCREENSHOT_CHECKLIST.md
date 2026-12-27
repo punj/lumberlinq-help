@@ -303,3 +303,5 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 - [ ] Consignments smart search (chips under the search box), 25 Dec: https://app.lumberlinq.com/consignments/list
 - [ ] Mill Jobs and Off-cuts smart search, 25 Dec: https://app.lumberlinq.com/inventory/mill-jobs
 - [ ] Account page new layout (sections), retake account__notification-preferences__01 and account__danger-zone__01, 25 Dec: https://app.lumberlinq.com/edit/account-details
+
+- [ ] 2026-12-27: Labels > scan a label, the piece card. URL: https://app.lumberlinq.com/labels (open the scan sheet). Page: labels/user-manual.
