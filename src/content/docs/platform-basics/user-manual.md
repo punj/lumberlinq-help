@@ -172,6 +172,14 @@ Files (PDF, Word, Excel) copied on an iPhone cannot be pasted yet, and sharing a
 
 Open your **profile menu** (top right; on a phone, the side menu) and choose **Give Feedback** to tell us what works and what doesn't. Your feedback goes straight to the LumberLinq team.
 
+## Phone menu: more room for the page
+
+With the bottom-bar menu on a phone:
+
+- **Hide only the bottom bar:** tap the small **˅** tab on the bar's top edge, above **More**.
+- **Focus mode (hide header and bottom bar):** open the menu and tap the small **Focus** button beside the search box.
+- **Bring them back:** tap the thin strip at the bottom of the screen.
+
 ## Utility
 
 Open **Main Menu → Utility** for four built-in calculation tools, so timber teams can do everyday conversions and sums without a separate spreadsheet or a phone calculator: **Calculator**, **Cost Estimate**, **Unit Conversion**, and **Generate Slab**.

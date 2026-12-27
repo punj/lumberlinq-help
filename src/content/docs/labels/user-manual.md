@@ -55,6 +55,20 @@ On a Stock Unit tally with labels switched on, every saved row has a **Label** c
 - **Refused scans:** the amber chip counts scans from the last 7 days that were refused because the label was already on another row. Tap it to see which label, when and by whom.
 - **Label options for this unit** (the menu in the label bar): labels per row, which label design to use, and whether to print when a row is saved. Each can follow the company setting.
 
+## Print, reprint and label format
+
+Being switched on step by step: if you do not see **Print / reprint**, your company does not have it yet and printing works as before.
+
+**Print options.** Before labels print, a window opens (a bottom sheet on a phone): choose the **Template** (label format; it starts on your company's usual one), the **output** (A4 sheet, label size or Bluetooth printer) and **black and white**. **Cancel** prints nothing and uses no label number.
+
+**Square (sawn) timber.** Open the Stock Unit > **Labels** > **Print / reprint**.
+
+- **Print new > One label per piece:** every piece gets its own label, numbered 1 of N. Scanning it shows that one piece and its volume.
+- **Print new > One label per row:** one **bundle sticker** for the row. Scanning it shows the bundle: number of pieces, size, volume, origin and place.
+- **Reprint (same numbers):** for a lost or damaged label, or a deleted file. Print **all**, **a range** or **one label**. No new number is made. Each label under **Show labels** also has its own printer button.
+
+More than 500 labels print in parts of 500 (allow your browser to download several files). If a row already has one label and you print per piece, that label becomes piece 1.
+
 ## Supplier labels: count by scanning
 
 Use this when your **supplier has already stuck a number on each piece or pack** and sends a tallysheet with those numbers. You then count a truck by scanning.
