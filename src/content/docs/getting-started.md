@@ -87,3 +87,7 @@ Good to know:
 ## Need Help?
 
 Browse the sections in the sidebar for step-by-step guides and FAQs for every module. If you need further support, contact us at [lumberlinq.com/contact](https://lumberlinq.com/contact).
+
+## Which account am I signed in with?
+
+Open the menu (on a phone, **More**). The card at the bottom shows your name and the email or mobile number you signed in with. Tap the copy button to copy it; tap the card for your account options.

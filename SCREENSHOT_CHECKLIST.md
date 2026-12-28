@@ -305,3 +305,5 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 - [ ] Account page new layout (sections), retake account__notification-preferences__01 and account__danger-zone__01, 25 Dec: https://app.lumberlinq.com/edit/account-details
 
 - [ ] 2026-12-27: Labels > scan a label, the piece card. URL: https://app.lumberlinq.com/labels (open the scan sheet). Page: labels/user-manual.
+
+- 2026-12-28: Edit Mill Job dialog (draft job) https://app.lumberlinq.com/inventory/mill-jobs ; account card at the bottom of the menu https://app.lumberlinq.com/dashboard-v7

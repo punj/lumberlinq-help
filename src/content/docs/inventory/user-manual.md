@@ -258,6 +258,12 @@ On a **phone** the screen fills the whole display: the sections sit one under an
 
 **A finished run's output tally is locked.** Once a run is **Completed**, the output tally you recorded for it is final — the wood has already been added to stock as a new Lot. Opening that tally afterwards shows it **read-only**: the cells cannot be edited and the Save, Undo and Import buttons are not shown. This is on purpose, so the tally always matches the stock it created. To change the output of a finished run use **Edit Output** on the run; to correct a stock figure use **Add Adjustment** — both leave a record of the change.
 
+**Changing a draft job.** Before a job starts, open it and tap **Edit job** (or the pencil on **Input**). It opens in the same two steps as a new job: the volume or scanned logs, pieces, mill, date, output, operator and notes can all be changed. The input batch stays fixed: to use another batch, cancel the draft and create a new job.
+
+**After a job starts, its input is locked.** Tap the lock on **Input** to see why. If the input is wrong, cancel the job and create a new one. When you press **Complete job**, LumberLinq asks once more, showing what went in and what came out, before it goes into stock.
+
+**Cancelling a job.** A draft, running or paused job can be cancelled. The wood it was holding goes back to the batch, scanned logs become free again, and the assigned operator is told.
+
 **Pausing a run:** if something more urgent needs the mill, click **Pause** on a running job (an optional note explaining why is available but never required). A paused job can be **Resumed** back to running, or **Cancelled** directly without resuming first — nothing about its reserved input stock changes while paused.
 
 **Filtering and sorting the list:** a Status dropdown above the runs table narrows it to All, Draft, Running, Paused, Finished (Completed + Cancelled together), Completed, or Cancelled. A Sort dropdown next to it reorders by Newest First (default), Oldest First, or Run Code A-Z.
@@ -274,7 +280,7 @@ On a **phone** the screen fills the whole display: the sections sit one under an
 
 ## Scan Logs Into a Mill Job (New)
 
-Don't know the volume, only the logs? Scan them and LumberLinq adds up the volume and pieces for you. This needs the **Barcode / QR** or **RFID / NFC** add-on. Without it the New Mill Job form stays as before.
+Don't know the volume, only the logs? Scan them and LumberLinq adds up the volume and pieces for you. This needs the **Barcode / QR** or **RFID / NFC** add-on; a company that already has labels keeps it if the add-on ends. Without either, the New Mill Job form stays as before.
 
 1. Open **Inventory → Mill Jobs → New Mill Job** and pick the input batch.
 2. Under **What goes in?** choose **Scan logs** (the other choice is **CBM**; it is one or the other).
