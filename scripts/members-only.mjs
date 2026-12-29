@@ -15,7 +15,11 @@ for (const f of members) {
 const pics = text => new Set(text.match(/\/screenshots\/[\w./-]+\.(?:png|jpe?g|webp|gif|mp4)/g) || []);
 const open = new Set(), closed = new Set();
 for (const f of walk('src')) if (/\.(mdx?|astro|css|ts|mjs)$/.test(f)) for (const p of pics(readFileSync(f, 'utf8'))) (members.has(f) ? closed : open).add(p);
-const onlyClosed = [...closed].filter(p => !open.has(p)).sort();
+// every picture that no open page shows is closed, also the ones no page uses today
+const all = walk('public/screenshots').filter(f => /\.(png|jpe?g|webp|gif|mp4)$/i.test(f)).map(f => f.slice('public'.length));
+const odd = all.filter(p => !/^[\w./-]+$/.test(p));
+if (odd.length) throw new Error('Rename these pictures (only letters, numbers, . _ - are allowed): ' + odd.join(', '));
+const onlyClosed = all.filter(p => !open.has(p)).sort();
 const esc = s => s.replace(/[.]/g, '\\.');
 const block = re => `location ~ ${re} {
     auth_request /_ll_access;
@@ -39,4 +43,4 @@ location = /_ll_access {
 conf += block(`^/(${list.join('|')})(/|/index\\.html)?$`);
 for (let i = 0; i < onlyClosed.length; i += 20) conf += block(`^(${onlyClosed.slice(i, i + 20).map(esc).join('|')})$`);
 writeFileSync('nginx/members-only.conf', conf);
-console.log(members.size, 'pages,', onlyClosed.length, 'pictures closed,', closed.size - onlyClosed.length, 'pictures shared with public pages');
+console.log(members.size, 'pages,', onlyClosed.length, 'pictures closed,', all.length - onlyClosed.length, 'open (shown on public pages),', [...closed].filter(p => open.has(p)).length, 'shared');

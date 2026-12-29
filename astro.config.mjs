@@ -1,5 +1,13 @@
+import { readFileSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+
+// Guides in members-only.json need a sign-in: mark them with a lock in the menu.
+const locked = new Set(JSON.parse(readFileSync('members-only.json', 'utf8')).map((s) => `/${s}/`));
+const secured = (items) => items.map((item) => {
+  if (item.items) return { ...item, items: secured(item.items) };
+  return locked.has(item.link) ? { ...item, badge: { text: '🔒 Secured', variant: 'note' } } : item;
+});
 
 export default defineConfig({
   site: 'https://help.lumberlinq.com',
@@ -22,7 +30,7 @@ export default defineConfig({
         { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
         { tag: 'meta', attrs: { name: 'twitter:image', content: 'https://help.lumberlinq.com/og-image.png' } },
       ],
-      sidebar: [
+      sidebar: secured([
         {
           label: 'Getting Started',
           link: '/getting-started/',
@@ -213,7 +221,7 @@ export default defineConfig({
             { label: 'Pricing', link: 'https://lumberlinq.com/pricing/' },
           ],
         },
-      ],
+      ]),
     }),
   ],
 });
