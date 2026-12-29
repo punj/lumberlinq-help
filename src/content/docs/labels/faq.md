@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Labels, Barcodes and QR - FAQ
 description: Short answers about labels, scanning, the three working modes and how strict the checks are.
 ---
