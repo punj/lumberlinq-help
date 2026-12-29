@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Dashboard, Utility, Storage & Support — User Manual
 description: The Dashboard landing page, calculation utilities, file storage, and support tickets in LumberLinq.
 ---

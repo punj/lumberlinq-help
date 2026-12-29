@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: How Stock Moves — Stock Unit, Lot, Mill Job
 description: The three words LumberLinq uses for stock, how wood moves from purchase to sale, which stock is used first, and what happens when you save and confirm a Stock Out.
 ---

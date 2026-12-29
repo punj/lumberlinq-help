@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Codes, Nicknames and the Saved Screen
 description: How batch, mill job, off-cut and consignment codes work, how to give a record a short nickname, how to switch between the code and the nickname, and what the Saved screen and Recent saves show.
 ---

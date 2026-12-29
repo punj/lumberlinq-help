@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Inventory — Off-cuts
 description: Record the small leftover pieces from sawing as stock, roughly or piece by piece, and let the exact measuring happen when a container is loaded.
 ---

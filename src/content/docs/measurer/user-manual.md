@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Measurer Account — User Manual
 description: How a measurement provider signs up for the free Measurer account, adds their team, makes tallies, sends them to a LumberLinq client, uses the recycle bin and invites other measurers.
 ---

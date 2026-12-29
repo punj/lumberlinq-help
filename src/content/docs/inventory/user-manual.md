@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Inventory — User Manual
 description: Tracking timber stock from receipt through processing to consignment in LumberLinq.
 ---

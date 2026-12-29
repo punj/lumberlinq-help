@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Mill Operators & Custom-Made Processing — FAQ
 description: Frequently asked questions about mill operators and Custom-Made processing in LumberLinq.
 ---

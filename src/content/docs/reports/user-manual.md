@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Reports — User Manual
 description: Step-by-step guide for running and exporting every one of LumberLinq's 12 built-in reports.
 ---

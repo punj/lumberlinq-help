@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Inventory — Stock Statement
 description: Prove what happened to any stock — received, milled with wastage, sold, adjusted and still in stock — like a balance sheet.
 ---

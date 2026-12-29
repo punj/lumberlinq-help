@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Mill Command Center — User Manual
 description: The Command Center — a single owner-facing view of inventory, mill floor activity, money, and consignments, plus Machine management.
 ---

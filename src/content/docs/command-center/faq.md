@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Mill Command Center — FAQ
 description: Frequently asked questions about the Command Center and Machine management in LumberLinq.
 ---

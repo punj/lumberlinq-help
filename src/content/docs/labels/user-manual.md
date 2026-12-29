@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Labels, Barcodes and QR - User Manual
 description: Print labels for logs and stacks, scan them, and run receiving and loading checks in LumberLinq - the three working modes, how strict to be, label sheets, Bluetooth printers, sound and NFC or RFID tags.
 ---

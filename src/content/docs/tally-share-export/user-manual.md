@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Sharing & Exporting Tally Sheets — User Manual
 description: Creating shareable tally links and exporting tally reports in LumberLinq.
 ---

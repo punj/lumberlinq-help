@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Mill Operators & Custom-Made Processing — User Manual
 description: Running Custom-Made (Re-saw) processing and managing your mill operator roster in LumberLinq.
 ---

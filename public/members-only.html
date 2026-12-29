@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sign in to read this guide · LumberLinq Help</title>
+<link rel="icon" href="/favicon.svg">
+<style>
+*{margin:0;box-sizing:border-box}
+body{min-height:100vh;display:grid;place-items:center;padding:24px;background:#061110;color:#eef7f5;font-family:system-ui,"Segoe UI",sans-serif;overflow:hidden auto}
+.glow{position:fixed;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
+.g1{background:#14a89c;top:-25vmax;left:-15vmax}.g2{background:#8bbf4d;bottom:-30vmax;right:-20vmax;animation-delay:-7s}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+main{position:relative;width:min(520px,100%);text-align:center;padding:44px 32px;border-radius:32px;background:#ffffff0d;border:1px solid #ffffff1f;backdrop-filter:blur(18px);box-shadow:0 40px 90px -30px #000;animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(30px) scale(.96)}}
+svg{width:150px;height:150px}
+.ring{animation:spin 16s linear infinite;transform-origin:75px 75px}@keyframes spin{to{transform:rotate(360deg)}}
+.lock{animation:float 3.6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-7px)}}
+h1{font-size:clamp(26px,6vw,34px);line-height:1.2;margin:14px 0 10px;background:linear-gradient(100deg,#fff 20%,#b9ec8a 50%,#3fd0c0 80%);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;padding-bottom:4px}
+@keyframes shine{to{background-position:-200% 0}}
+p{color:#a9c5c0;line-height:1.6}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+a{padding:14px 26px;border-radius:99px;font-weight:700;text-decoration:none;transition:transform .25s,box-shadow .25s}
+a:hover{transform:translateY(-3px)}
+.go{background:linear-gradient(135deg,#17b3a6,#0b6f6a);color:#fff;box-shadow:0 14px 30px -12px #14a89c}
+.alt{color:#eef7f5;border:1px solid #ffffff38}
+small{display:block;margin-top:20px;color:#7f9c97}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<main>
+  <svg viewBox="0 0 150 150" aria-hidden="true">
+    <g class="ring" fill="none" stroke-linecap="round"><circle cx="75" cy="75" r="66" stroke="#14a89c" stroke-width="3" stroke-dasharray="90 325"/><circle cx="75" cy="75" r="56" stroke="#8bbf4d" stroke-width="2" stroke-dasharray="40 312"/></g>
+    <g class="lock"><path d="M58 70V57a17 17 0 0 1 34 0v13" fill="none" stroke="#e8f6f3" stroke-width="7"/><rect x="48" y="68" width="54" height="44" rx="12" fill="#14a89c"/><circle cx="75" cy="86" r="7" fill="#fff"/><rect x="72" y="88" width="6" height="14" rx="3" fill="#fff"/></g>
+  </svg>
+  <h1>This guide is for LumberLinq users</h1>
+  <p>Sign in to LumberLinq, then come back to this tab. The guide opens by itself.</p>
+  <div class="row">
+    <a class="go" href="https://app.lumberlinq.com/login" target="_blank" rel="noopener">Sign in to read</a>
+    <a class="alt" href="https://lumberlinq.com/demo">See a demo</a>
+  </div>
+  <small><a style="padding:0;color:inherit;text-decoration:underline" href="/">Back to the Help Center</a></small>
+</main>
+<script>
+// Came back after signing in: load the page again, once per return.
+let left=false;document.addEventListener('visibilitychange',()=>{if(document.hidden)left=true;else if(left&&location.pathname!=='/members-only.html'){location.reload()}});
+</script>
+</body>
+</html>

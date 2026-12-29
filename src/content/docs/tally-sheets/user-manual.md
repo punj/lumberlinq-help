@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Tally Sheets — User Manual
 description: Step-by-step guide for creating and managing Round and Square tally sheets in LumberLinq.
 ---

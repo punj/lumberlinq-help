@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Consignments — User Manual
 description: Step-by-step guide for creating, editing, and managing consignments in LumberLinq.
 ---

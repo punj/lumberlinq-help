@@ -1,4 +1,10 @@
 ---
+pagefind: false
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex
 title: Buying and Selling Timber — Stock In, Stock Out and Consignments
 description: A beginner guide to the whole flow — how to buy (Stock In) and sell (Stock Out), what each consignment status does, where stock goes up and down, every consignment tab, and what to do when you make a mistake.
 ---
