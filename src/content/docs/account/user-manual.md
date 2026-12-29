@@ -55,7 +55,7 @@ On the login page, click **Sign Up** to flip the card to registration.
 
 ### Account Setup Wizard
 
-After verifying your email, complete the setup wizard before accessing the main application. Each step must be finished before the next unlocks — see [Getting Started](/getting-started/) for the full step-by-step walkthrough (Personal Details → Company Details → Subscription → Payment → Confirmation).
+After verifying your email, complete the setup wizard before accessing the main application. Each step must be finished before the next unlocks — see [Getting Started](/getting-started/) for the full step-by-step walkthrough (Personal Details → Company Details → Subscription → Payment → Confirmation). On the free Seedling plan there is no Payment step.
 
 ### Verifying Your Mobile Number
 
