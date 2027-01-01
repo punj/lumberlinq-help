@@ -92,6 +92,20 @@ export default defineConfig({
           ],
         },
         {
+          label: 'Plywood Factory',
+          items: [
+            { label: 'User Manual', link: '/plywood/user-manual/' },
+            { label: 'FAQ', link: '/plywood/faq/' },
+          ],
+        },
+        {
+          label: 'Pallet Factory',
+          items: [
+            { label: 'User Manual', link: '/pallets/user-manual/' },
+            { label: 'FAQ', link: '/pallets/faq/' },
+          ],
+        },
+        {
           label: 'Price Lists',
           items: [
             { label: 'User Manual', link: '/price-lists/user-manual/' },

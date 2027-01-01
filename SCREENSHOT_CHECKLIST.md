@@ -307,3 +307,10 @@ from **Pending** to **Done** (keep them, don't delete — this file is the histo
 - [ ] 2026-12-27: Labels > scan a label, the piece card. URL: https://app.lumberlinq.com/labels (open the scan sheet). Page: labels/user-manual.
 
 - 2026-12-28: Edit Mill Job dialog (draft job) https://app.lumberlinq.com/inventory/mill-jobs ; account card at the bottom of the menu https://app.lumberlinq.com/dashboard-v7
+
+- 2027-01-01 · plywood/user-manual · public/screenshots/plywood/press-batches.png · https://app.lumberlinq.com/plywood/batches (company with the module on) · new page has no picture
+- 2027-01-01 · plywood/user-manual · public/screenshots/plywood/factory-stock.png · https://app.lumberlinq.com/plywood/stock (company with the module on) · new page has no picture
+- 2027-01-01 · plywood/user-manual · public/screenshots/plywood/orders.png · https://app.lumberlinq.com/plywood/orders (company with the module on) · new page has no picture
+- 2027-01-01 · plywood/user-manual · public/screenshots/plywood/dealers.png · https://app.lumberlinq.com/plywood/dealers (company with the module on) · new page has no picture
+- 2027-01-01 · pallets/user-manual · public/screenshots/pallets/designs.png · https://app.lumberlinq.com/pallet/designs (company with the module on) · new page has no picture
+- 2027-01-01 · pallets/user-manual · public/screenshots/pallets/orders.png · https://app.lumberlinq.com/pallet/orders (company with the module on) · new page has no picture
