@@ -6,7 +6,7 @@ head:
       name: robots
       content: noindex
 title: Pallet Factory — User Manual
-description: Run a pallet factory in LumberLinq: designs, orders, production, heat treatment and dispatch.
+description: "Run a pallet factory in LumberLinq: designs, orders, production, heat treatment and dispatch."
 ---
 
 ## What is the Pallets module?

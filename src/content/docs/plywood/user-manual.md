@@ -6,7 +6,7 @@ head:
       name: robots
       content: noindex
 title: Plywood Factory — User Manual
-description: Run a plywood factory in LumberLinq: press batches, tests, stock, orders and dealers.
+description: "Run a plywood factory in LumberLinq: press batches, tests, stock, orders and dealers."
 ---
 
 ## What is the Plywood module?
